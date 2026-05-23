@@ -1,0 +1,113 @@
+Chapter 7: Create/Compose Post
+1:21:561 hour, 21 minutes, 56 secondsNow let's jump on the phase four uh in which we are going to create a post and
+1:22:031 hour, 22 minutes, 3 secondsadd an option to schedule. So once you open it uh over here you will find the complete over overview. Now in this case
+1:22:121 hour, 22 minutes, 12 secondsuh in this particular phase we are going to build a core post composition and scheduling feature. Obviously it will create a new route called compose and
+1:22:201 hour, 22 minutes, 20 secondsincluding platform selection option caption editor media upload via image kit AI caption generation via Gemini AI
+1:22:291 hour, 22 minutes, 29 secondsmodel and inest to do the scheduling part. So obviously inest will run in the background and whatever the resources we
+1:22:371 hour, 22 minutes, 37 secondsare using it's completely free. Now first an image kit if you don't know about image kit I will tell you in a moment. So image in uh using this image
+1:22:471 hour, 22 minutes, 47 secondskit you can even generate an AI images as well. So I'm going to add a new point also use image kit to generate URL base
+1:22:571 hour, 22 minutes, 57 secondsimages if user needed and also add option for AI
+1:23:061 hour, 23 minutes, 6 secondstransformation for uploaded or/
+1:23:151 hour, 23 minutes, 15 secondsselected image So for example, if you want to remove the background of the image, you don't
+1:23:231 hour, 23 minutes, 23 secondsneed to go go to any third party, you can directly use an image kid URL based AI transformation which I'm going to
+1:23:301 hour, 23 minutes, 30 secondstell you in a moment. But uh that's how easily image kit can help us to add an AI transformation. Then Gemini AI
+1:23:391 hour, 23 minutes, 39 secondscaption um uh it will add an caption for your um post also. uh one more u point we are
+1:23:481 hour, 23 minutes, 48 secondsgoing to add. So over here we're going to say let me also
+1:23:561 hour, 23 minutes, 56 secondsadd option to create AI or create post using AI. So add a
+1:24:051 hour, 24 minutes, 5 secondsdialogue when user want to use AI to create
+1:24:131 hour, 24 minutes, 13 secondspost or to here we will say to write post content okay then inest for the
+1:24:201 hour, 24 minutes, 20 secondsbackground job then these are the API okay which will help us to uh create a post save or delete the post okay or
+1:24:291 hour, 24 minutes, 29 secondsschedule then it will have the compos page UI So it has the selector, caption editor, AI assistant bar and all of
+1:24:381 hour, 24 minutes, 38 secondsthese information. Um I think that's pretty much and below we have the acceptance criteria. We are not using
+1:24:451 hour, 24 minutes, 45 secondsbul MQ. We are using inest okay to schedule. I think that's all we needed.
+1:24:501 hour, 24 minutes, 50 secondsSo I will copy this uh all the requirements. Then I will open an anti-gravity AI agent and then
+1:24:591 hour, 24 minutes, 59 secondsI'm going to paste it all of this requirement. Now let's send it. Now you have option uh because I'm in a planning
+1:25:061 hour, 25 minutes, 6 secondsmode. Okay. But you can directly start executing it. Uh you can uh you don't need to wait for the planning because uh
+1:25:131 hour, 25 minutes, 13 secondstracer already um did all the planning all the specification writing everything for us. Okay. So it's totally up to you.
+1:25:221 hour, 25 minutes, 22 secondsSo now we'll wait for the implementation plan from the uh agent as well as then we'll start
+1:25:301 hour, 25 minutes, 30 secondsimplementing it. So the implementation plan is ready from the Google's anti-ravity AI agent. So it will start
+1:25:381 hour, 25 minutes, 38 secondsinstalling the ingest and the lucid react I think which is already there. Um then it uh it will also set up the
+1:25:461 hour, 25 minutes, 46 secondsenvironment variable for the image key gemini and other details. So we'll just proceed with the changes.
+1:25:561 hour, 25 minutes, 56 secondsNow the implementation wise it's completed and if you go to this walk through it implemented uh the phase 4
+1:26:041 hour, 26 minutes, 4 secondswhatever we mentioned right also uh so in this particular feature we added the core post composition feature and
+1:26:131 hour, 26 minutes, 13 secondsscheduling feature as well. So these are some key changes it added. Obviously we need to set up the um Gemini API key and
+1:26:211 hour, 26 minutes, 21 secondsthe image kit um private and public key which we are going to set up in a moment. It also updated a new field
+1:26:291 hour, 26 minutes, 29 secondsinside the database. So it is very important to update our DB. So I'm going to stop drizzle kit and let's push the
+1:26:361 hour, 26 minutes, 36 secondsall new changes and once the changes is pushed you can verify by running the studio. Okay. So if I go back to a
+1:26:441 hour, 26 minutes, 44 secondsdrizzle obviously there are some changes uh it made so these changes will be now updated to our database. Next important
+1:26:521 hour, 26 minutes, 52 secondsthing is to verify. So we'll go back and the route is compost. So let's go to this compost. So right now we are
+1:27:011 hour, 27 minutes, 1 secondgetting error because it's trying to render image from the Twitter. So it's saying that this particular host name is
+1:27:091 hour, 27 minutes, 9 secondsnot configured under the next.config.js js file. So whenever you are rendering any image from the URL that host name
+1:27:171 hour, 27 minutes, 17 secondsshould be uh added to your next doconfig.js file. So it means we are whitelisting it. So go to the next doconfig.ts
+1:27:261 hour, 27 minutes, 26 secondsfile and at the top I will say images then domains and then add or whitelist
+1:27:341 hour, 27 minutes, 34 secondsthis particular domain. Once you did done with this one, refresh your screen.
+1:27:391 hour, 27 minutes, 39 secondsAnd now if you see we have option to compose the post. Obviously here you can add whatever you want. Obviously you
+1:27:461 hour, 27 minutes, 46 secondsalso can generate using an AI model. So you can just enter it and click generate. It will generate the proper
+1:27:531 hour, 27 minutes, 53 secondscaption for you. Then you have option to upload a media. So if you select um any media, you will see an option to upload
+1:28:021 hour, 28 minutes, 2 secondsit. Right now it's not working because we did not set up an image kit and option to schedule the post. Once you enable you have a option to select the
+1:28:101 hour, 28 minutes, 10 secondsproper date, the time and then you have opt uh you can either save it as a draft or schedule that post. On the right hand
+1:28:181 hour, 28 minutes, 18 secondsside you will see the preview. As soon as you select any platform you will see the preview of that platform. Okay. Now
+1:28:251 hour, 28 minutes, 25 secondsonce you connected um you have option on which platform you want to send and then based on that it will u publish on that
+1:28:331 hour, 28 minutes, 33 secondsplatform also based on which uh social platform you are selecting uh based on that it show the maximum
+1:28:421 hour, 28 minutes, 42 secondscount for that one. So that also already is taking care. Now two important thing that we need to set up is to first go to
+1:28:491 hour, 28 minutes, 49 secondsthe imagekit.io. I will put the link in the description to get a free credit to the image kit. Image kit is a platform
+1:28:571 hour, 28 minutes, 57 secondswhere you can upload and store your images, file, video. But not only that, you can also implement an AI transformation feature.
+1:29:081 hour, 29 minutes, 8 secondsSo this is a very um um fast AI transformation feature because you don't need to add any HDK. It simply update
+1:29:161 hour, 29 minutes, 16 secondsyou in inside your URL. You can change it, modify it by just entering directly inside the URL. Uh it also help us to
+1:29:241 hour, 29 minutes, 24 secondsoptimize your images and resize or crop or transform your images directly from URL. Okay. And not only images but you
+1:29:331 hour, 29 minutes, 33 secondscan even transform and make any AI transformation in any video. Okay. So if you don't have an account, make sure to
+1:29:401 hour, 29 minutes, 40 secondscreate click the link in the description, create a new account. Uh go to this dashboard inside the media library. You will see I already have lot
+1:29:491 hour, 29 minutes, 49 secondsof different images uploaded. I already use this image kit in many of my application.
+1:29:561 hour, 29 minutes, 56 secondsUm on the left side panel you will find an option called developer option. From here you need to copy this public key and private key. So let's go back to
+1:30:051 hour, 30 minutes, 5 secondsthis walk through and not walk through but yeah I think walk through only and here we need to add an API key. I don't
+1:30:131 hour, 30 minutes, 13 secondsknow it's not mentioned over here. But if I go to the env file uh if you see it's already created this
+1:30:211 hour, 30 minutes, 21 secondsenvironment variable. So we need to add public key first. So I will copy this key. We'll paste it here. Then we'll copy this
+1:30:301 hour, 30 minutes, 30 secondsprivate key. I will paste it that. Then also you have to copy this URL endpoint.
+1:30:341 hour, 30 minutes, 34 secondsAnd then in order to generate a Gemini API key, simply head to the ai.studio.google
+1:30:411 hour, 30 minutes, 41 secondsfrom Google and from there uh simply go to this API key. You can
+1:30:491 hour, 30 minutes, 49 secondstry anything on this AI studio which is quite popular and you have option to create an API key. So over here I will
+1:30:581 hour, 30 minutes, 58 secondsname it as social copilot dev key. Then I will click on create API key
+1:31:081 hour, 31 minutes, 8 secondsis free to create and use. Um simply copy this key once you copy paste it in your dot environment variable. And now
+1:31:161 hour, 31 minutes, 16 secondslet's test this out. So I will refresh this screen because we have all the key.
+1:31:211 hour, 31 minutes, 21 secondsSo here we will say create tasker app post and then click generate. So right
+1:31:301 hour, 31 minutes, 30 secondsnow nothing happened. Okay. Even though if I try to create it but if I go to the U network or sorry inside the terminal
+1:31:381 hour, 31 minutes, 38 secondsyou will see it it giving an error and it's saying that this particular model is no longer in use. Okay. So basically it uses a old model. So I will just copy
+1:31:461 hour, 31 minutes, 46 secondsthis model. I will search this model first where it actually use and go to that particular file. Obviously we need to replace this model name. Now in order
+1:31:551 hour, 31 minutes, 55 secondsto get a correct model head to this Google AI studio and then click on this model selection over here. you will find a bunch of different models. Okay. Uh
+1:32:041 hour, 32 minutes, 4 secondsyou can copy whichever you like. Uh so in my case I will select the lowest cost. So I will select this Gemini flash
+1:32:131 hour, 32 minutes, 13 secondslatest and then simply you can replace it over here and then save it. Once that is done let's try it out. So if I click generate.
+1:32:241 hour, 32 minutes, 24 secondsSo currently it's generating obviously it will generate a small post and boom.
+1:32:281 hour, 32 minutes, 28 secondsIf you see it generated a post uh as well as uh the hashtag as well for our
+1:32:351 hour, 32 minutes, 35 secondspost. If I click on this platform on the right hand side you will see how it actually looks on the Twitter. Obviously you can add more proper UI to that.
+1:32:441 hour, 32 minutes, 44 secondsOkay, which I'm going to add later on.
+1:32:471 hour, 32 minutes, 47 secondsCurrently uh for a Twitter the size if you see it's quite bigger. So let's remove some hashtags
+1:32:541 hour, 32 minutes, 54 secondsover here. I will remove that one as well. I think this is pretty good. Now then let's try to upload an image. So I
+1:33:021 hour, 33 minutes, 2 secondsalready have bunch of images which I'm going to use. Let's use this simple image and somehow the image is not getting
+1:33:111 hour, 33 minutes, 11 secondsuploaded. So I will verify by going to the terminal. I don't know where it goes. So again there is some issue with
+1:33:201 hour, 33 minutes, 20 secondsthe image kit. Okay. So and there is some error. Um so let's copy that as it
+1:33:281 hour, 33 minutes, 28 secondsis inside the new agent. I will just add it. And here I will also mention that
+1:33:331 hour, 33 minutes, 33 secondsimage kit upload media/ image is failing and then hit enter. And if you see once
+1:33:411 hour, 33 minutes, 41 secondsit is implemented we can go back. Let's refresh this screen. Uh let's try to upload the image first. And if you see
+1:33:501 hour, 33 minutes, 50 secondsit's get uploaded but it's saying that invalid prop because our image is uploaded on this URL. If I open you will
+1:33:571 hour, 33 minutes, 57 secondssee it uploaded to the image kit. But in order to render inside your neckj application you have to add this host
+1:34:041 hour, 34 minutes, 4 secondsname. So similar way we already added right for other host name. So I will just copy this host name. Then we'll go back to our next doconfig.ts file.
+1:34:181 hour, 34 minutes, 18 secondsLet me close this and inside this domain section
+1:34:251 hour, 34 minutes, 25 secondsI will add that and then save it. Now if I refresh it
+1:34:321 hour, 34 minutes, 32 secondsand try to upload a new image then it will work. See and you can add
+1:34:401 hour, 34 minutes, 40 secondsmultiple image obviously. Um you can write an AI prompt. Let's say calories
+1:34:461 hour, 34 minutes, 46 secondstracker app call calorics.
+1:34:541 hour, 34 minutes, 54 secondsLet's click generate. And if you see it generated as well. So you have option to schedule this post at any specific time.
+1:35:031 hour, 35 minutes, 3 secondsAnd then once you are happy with it, you can even see the preview how it actually look on the right side. You can even save it as a draft. You have option to
+1:35:111 hour, 35 minutes, 11 secondssave it as a draft as well. Okay. it gets saved. Um I don't know where it's saved yet because there are few pages
+1:35:201 hour, 35 minutes, 20 secondsit's not still implemented but you can even um connect or schedule it. Now
+1:35:281 hour, 35 minutes, 28 secondsanother important thing right now in order to go to the compose by mistake the compose is on this particular route
+1:35:351 hour, 35 minutes, 35 secondsright so we need to fix that. So simply if you go to this compose right you can just drag this compose inside the
+1:35:431 hour, 35 minutes, 43 secondsdashboard because we want dashboard/compose here we'll say yes and it will update all the imports.
+1:35:541 hour, 35 minutes, 54 secondsOkay so over here uh this is a validator I think we don't need this.
+1:36:011 hour, 36 minutes, 1 secondLet's ignore that and let's go back to the dashboard. And again on the dashboard if I click dashboard/ compost.
+1:36:121 hour, 36 minutes, 12 secondsNow you will see it's routed to that compost section. Okay. Also make sure on the click of add new post and new post
+1:36:201 hour, 36 minutes, 20 secondsit will navigate to this compost post post um page only. Okay. So that's how you have to implement it. So basically
+1:36:291 hour, 36 minutes, 29 secondsum in this particular phase we just make sure that compost post is working and is getting saved. You can even verify by
+1:36:361 hour, 36 minutes, 36 secondsgoing to the database and make sure the post is getting saved. So over here you you will see an option called post.
+1:36:431 hour, 36 minutes, 43 secondsCurrently it is in draft mode and here we have post targets. So on which platform it should navigate right. So
+1:36:521 hour, 36 minutes, 52 secondsthat um target platform also mention over here. And then we also have the media which we uploaded previously.

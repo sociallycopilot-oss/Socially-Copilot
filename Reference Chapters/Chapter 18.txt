@@ -1,0 +1,92 @@
+the comment section. Okay.
+Chapter 18: Deploy App
+2:50:122 hours, 50 minutes, 12 secondsNow let's learn how can we deploy this application on the cloud. Now there are few step we need to follow. First once the application is deployed then we have
+2:50:212 hours, 50 minutes, 21 secondsto make sure to connect our application to the ingest so that our backend service will run smoothly. Second
+2:50:282 hours, 50 minutes, 28 secondsimportant thing that wherever you updated the redirect URL and call back URL on uh Google platform or on even
+2:50:362 hours, 50 minutes, 36 secondsTwitter developer account you have to replace with the actual domain. Okay.
+2:50:412 hours, 50 minutes, 41 secondsBut but first thing first let's go to the github.com and inside the GitHub we'll create a new repo. Now we'll name
+2:50:492 hours, 50 minutes, 49 secondsit as a social copilot.
+2:50:542 hours, 50 minutes, 54 secondsThen depends on your private um option is you can change this visibility to private or
+2:51:012 hours, 51 minutes, 1 secondpublic and simply create the repo. Once the repo is created you can set this remote origin. So I will go back back to
+2:51:092 hours, 51 minutes, 9 secondsthis anti-gravity and inside the terminal first we'll initialize the git and then set the
+2:51:172 hours, 51 minutes, 17 secondsremote origin. Then go to the source control and inside the source control you can pass all of these changes. So
+2:51:262 hours, 51 minutes, 26 secondshere we'll say initial commit and then stage all of these change say commit and
+2:51:332 hours, 51 minutes, 33 secondssimply publish the branch. Once the branch is published simply push your code.
+2:51:402 hours, 51 minutes, 40 secondsOkay. So from here you can directly push your code and once it push you can refresh your repo. Then you will see all
+2:51:482 hours, 51 minutes, 48 secondsyour files are now available inside your repo. Perfect. Right now the second important thing let's go to the versel
+2:51:562 hours, 51 minutes, 56 secondswhere you want to deploy your application for a free. If you don't have an account, make sure to create a new account and then click on add new project.
+2:52:062 hours, 52 minutes, 6 secondsInside that, make sure to connect your GitHub repo if it's not connected already. As soon as you click uh
+2:52:132 hours, 52 minutes, 13 secondsconnected your repo, you will see your project. If it's not there, make sure to search it. Otherwise, simply click
+2:52:202 hours, 52 minutes, 20 secondsimport. Then we'll keep everything as it is. As this vers automatically detect that it's a NexJS application. But
+2:52:282 hours, 52 minutes, 28 secondsinside the environment variable, we have to add our own environment variable. So I will copy everything as it is and then
+2:52:362 hours, 52 minutes, 36 secondswe're going to paste it. Perfect. So and then at the end it deploy. Now one more important thing before deployment it
+2:52:452 hours, 52 minutes, 45 secondsalways very important to build your application locally. So in order to build your application simply type npm
+2:52:532 hours, 52 minutes, 53 secondsrun build command and then it will start building your application. If there is any error anything make sure to fix it
+2:53:012 hours, 53 minutes, 1 secondbefore uh deploying your application otherwise while deploying we'll get an error and then you have to again fix it
+2:53:092 hours, 53 minutes, 9 secondsand push that change. So right now in this case see uh we got an error right.
+2:53:142 hours, 53 minutes, 14 secondsSo you can just copy this error and you can tell to the AI agent. Now obviously if it makes uh make any
+2:53:232 hours, 53 minutes, 23 secondschanges make sure to push it and then you can start deployment. Okay, as simple as that. So your deployment will
+2:53:312 hours, 53 minutes, 31 secondsbe uh executed successfully. And once uh the bill is successfully uh generated
+2:53:402 hours, 53 minutes, 40 secondsthen you can simply push your changes
+2:53:482 hours, 53 minutes, 48 secondsand after that you can just verify by going to the GitHub that new changes will be there. See just now we post it
+2:53:552 hours, 53 minutes, 55 secondsright and inside the deployment you don't need to do anything simply click deploy and then it will deploy with all
+2:54:042 hours, 54 minutes, 4 secondsnew changes now just wait for the your deployment to finish and if you see our project is now ready and if I open it
+2:54:132 hours, 54 minutes, 13 secondsyou will see our home screen obviously uh you can even sign into your account
+2:54:202 hours, 54 minutes, 20 secondsand our database is already on the cloud. So you don't need to set up anything on our app. So you can simply
+2:54:282 hours, 54 minutes, 28 secondsgo back to the dashboard and then you will see all your details. Perfect.
+2:54:322 hours, 54 minutes, 32 secondsRight? But still the ingest is not yet integrated. So in order to set up the inest simply go to the inest dev server.
+2:54:412 hours, 54 minutes, 41 secondsSo I will go to this inest and if you don't have an account make sure to create a new account. Once you jump onto the ingest, you can simply click on this sync new app button. Okay?
+2:54:532 hours, 54 minutes, 53 secondsBecause first we have to sync our application. You can sync as many app you want. Here you have option either you can sync manually or you can sync
+2:55:002 hours, 55 minuteswith the versel. So let's click on that and then go to the versel configuration. Search your application name.
+2:55:082 hours, 55 minutes, 8 secondsSo in our case this is our app.
+2:55:102 hours, 55 minutes, 10 secondsCurrently it is disabled. So click on configure and then just enable this project
+2:55:182 hours, 55 minutes, 18 secondsstatus. Okay. Over here you have to give a um provide a path information. So whatever the domain we have. So in this
+2:55:252 hours, 55 minutes, 25 secondscase let's try to update our domain by going to the setting and then click on domain.
+2:55:362 hours, 55 minutes, 36 secondsSo oh I don't think so they added over here. So domain has a new section here.
+2:55:472 hours, 55 minutes, 47 secondsI'm going to edit this domain. So we'll say social copilot.
+2:55:512 hours, 55 minutes, 51 secondsIf it's not there then we have to update with some other
+2:56:012 hours, 56 minutes, 1 secondand once you are happy with this domain I will copy that and inside the inest
+2:56:082 hours, 56 minutes, 8 secondslet's add something like this. Okay. So / API/ingest um make sure to provide then http route as well.
+2:56:212 hours, 56 minutes, 21 secondssomething like this. Then you have to add this deployment protection key.
+2:56:262 hours, 56 minutes, 26 secondsOkay? Because um you have to bypass the deployment protection from the versel.
+2:56:322 hours, 56 minutes, 32 secondsSo I will go to the versel and inside the versel go to the setting.
+2:56:382 hours, 56 minutes, 38 secondsUnder setting you will have option called deployment protection. Either you can disable this one but if you don't want to disable you can bypass it. So
+2:56:462 hours, 56 minutes, 46 secondsyou can simply click add in just I will say new deployment bypass for this project. Click add
+2:56:572 hours, 56 minutes, 57 secondsin just de deployments we will say you can name anything you want. Okay.
+2:57:082 hours, 57 minutes, 8 secondsOh. So I think we don't need to add. You can just click on add. It automatically add it for you us. Okay. You don't need to enter your own. So simply copy that
+2:57:172 hours, 57 minutes, 17 secondsand then go to the ingest add this protection key and then save the configuration.
+2:57:242 hours, 57 minutes, 24 secondsOnce the configuration save your application will enable. So let's go back to versel over here. Search with
+2:57:332 hours, 57 minutes, 33 secondsyour name. Obviously it will take some time. Currently if you if you see it's saying enable. Now go to the integration and then it should display over here.
+2:57:442 hours, 57 minutes, 44 secondsCurrently if you see your application name is not displaying right now even though if you click on this integration section option from here you can do it
+2:57:532 hours, 57 minutes, 53 secondsthe same thing but if I click on sync app and add your app URL that's how you
+2:58:002 hours, 58 minutescan do it but whenever you add or connect with the versel it will add couple of environment variables if you
+2:58:082 hours, 58 minutes, 8 secondssee it added this inest event key and signing key right once it added it will deploy your application again. Okay,
+2:58:162 hours, 58 minutes, 16 secondsbecause that is very important. So if I go to the deployment currently, if you see it's still building and once it builds successfully, then only you will
+2:58:242 hours, 58 minutes, 24 secondssee your app name under this um ingest app page. Okay, so we'll wait along with this one inside this environment
+2:58:322 hours, 58 minutes, 32 secondsvariable. Um you need to add sorry you need to remove this inest de because we don't need this um environment variable
+2:58:402 hours, 58 minutes, 40 secondsover here. Also you need to update your application URL. So somewhere we added the app URL. So that you need to update
+2:58:492 hours, 58 minutes, 49 secondsor just search app URL. Okay. And you have to update with your domain name. So in this case this is our domain name. So
+2:58:582 hours, 58 minutes, 58 secondsI will update that. Once that is done simply redeploy application with this new environment variable.
+2:59:062 hours, 59 minutes, 6 secondsAnd once that deployment is com complete then we'll verify that our application is inside this ingest or not. And once
+2:59:142 hours, 59 minutes, 14 secondsthis is done you will see your application is now showing on the screen. Perfect. Right. So obviously it
+2:59:212 hours, 59 minutes, 21 secondshas a two function which is currently uh added. So I think that's all about the
+2:59:282 hours, 59 minutes, 28 secondsdeploying your application. Now the most important thing that you need to do uh the platform like Twitter which is x
+2:59:362 hours, 59 minutes, 36 secondsdeveloper account. So we can go to the um console.x.com and inside this where we created our
+2:59:432 hours, 59 minutes, 43 secondsapp. You need to update your redirect URL. Okay. You can add another as well.
+2:59:502 hours, 59 minutes, 50 secondsIt's totally um allowable. So you can simply go to our domain. So this is our domain.
+2:59:592 hours, 59 minutes, 59 secondsLet me copy this one and then add over here or you can
+3:00:043 hours, 4 secondsreplace with replace this with a new one
+3:00:123 hours, 12 secondssomething like this. Okay. And then at the end simply save it.
+3:00:183 hours, 18 secondsSo over here I think I thought it might be a space.
+3:00:253 hours, 25 secondsOh, let's remove the existing one and then save it. Okay, now once you save obviously um the you can even now
+3:00:343 hours, 34 secondsconnect to your um Twitter account. Okay, so that's how easy it is. Currently, it's already
+3:00:423 hours, 42 secondsconnected but if you disconnect it and try to connect it, it will allow you to connect. Just give some time because
+3:00:503 hours, 50 secondsonce you update it inside the console, it will take some time. Um and make sure you are updating in correct project. I think I updated in incorrect projects.
+3:01:003 hours, 1 minuteSo let me update quickly over here as well
+3:01:103 hours, 1 minute, 10 secondsand then save change and I'm going to try it again to connect with our Twitter
+3:01:173 hours, 1 minute, 17 secondsaccount. So if I click connect see it authorized me and then I can now um able to authorize obviously redirect thing to
+3:01:253 hours, 1 minute, 25 secondsan uh incorrect URL. So make sure to fix that. Um it just about the redirect URL inside your application which you can
+3:01:333 hours, 1 minute, 33 secondsfix it. And now if you see our Twitter account is now connected.
+3:01:383 hours, 1 minute, 38 secondsSo that's how guys you have to deploy your application on the cloud. If you any question any doubt let me know in the comment section. And if you still did not subscribe to our channel, make
+3:01:473 hours, 1 minute, 47 secondssure to subscribe. Don't forget to press like button. Share this video with your friends to who want to build the real
+3:01:533 hours, 1 minute, 53 secondsbusiness. And um press notification

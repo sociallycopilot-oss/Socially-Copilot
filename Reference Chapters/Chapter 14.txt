@@ -1,0 +1,25 @@
+Chapter 14: Dashboard Update
+2:22:362 hours, 22 minutes, 36 secondsNow the next uh implementation is nothing but the updating our dashboard.
+2:22:422 hours, 22 minutes, 42 secondsSo I will open this board from the tracer and then I will mark this as a done and let's
+2:22:502 hours, 22 minutes, 50 secondsopen this analytic dashboard uh requirements. So in this one we are going to build the analytics overview
+2:22:572 hours, 22 minutes, 57 secondspage at the analytics page with the engagement matrix chart and top performing post. Okay. And these are
+2:23:042 hours, 23 minutes, 4 secondssome tasks. So it will show the analytic data and we have the dedicated page for that one.
+2:23:112 hours, 23 minutes, 11 secondsSo um I think that's all we needed. If you see over here we have the acceptance criteria which you can test it later on once it is implemented. So let's copy
+2:23:202 hours, 23 minutes, 20 secondsthis requirements as it is. Then we'll go to this uh agent and we are
+2:23:282 hours, 23 minutes, 28 secondsgoing to paste it here and then simply send it. Now you might have one question that depends on your requirement this
+2:23:362 hours, 23 minutes, 36 secondsimplementation phase will generate different every time. Okay. So it not necessary it will generate in the same
+2:23:442 hours, 23 minutes, 44 secondsway. So don't worry just u make sure to execute it one by one and make sure to test it as per your requirements and
+2:23:522 hours, 23 minutes, 52 secondsthen it will implement your complete project for you. And now if you see it's implemented so inside the walk through
+2:24:002 hours, 24 minutesyou can check all of these point but in order to test everything one by one I will go to the tracer and I will check for this analytics and dashboard. Okay.
+2:24:122 hours, 24 minutes, 12 secondsSo inside the acceptance criteria we have some of the uh things that you can verify. So if I go to the dashboard you
+2:24:192 hours, 24 minutes, 19 secondswill see the analytics view we we posted a three um post then three are publish the schedule right now we don't have any
+2:24:272 hours, 24 minutes, 27 secondsschedule one and which one is failed over here it will show graph right now uh it's only for a one day so that's the reason it's showing only point but if
+2:24:352 hours, 24 minutes, 35 secondsyou come back then it will show you proper line graph on the right hand side you will see which platform you posted on so currently it's showing Twitter
+2:24:442 hours, 24 minutes, 44 secondsonly then you will see the recent posts section uh which platform he posted and everything. Perfect. At the bottom, this
+2:24:522 hours, 24 minutes, 52 secondsis just a demi data which you can connect with the actual data. So this is the task for you to fetch the actual likes, uh comment, impression,
+2:25:002 hours, 25 minuteseverything you can fetch it um on your post as simple as that. Okay. So our dashboard is also now ready. And
+2:25:082 hours, 25 minutes, 8 secondsinteresting part is uh uh it works for both. Okay. You can even change the dates uh depends on your selection. it
+2:25:162 hours, 25 minutes, 16 secondswill update this analytics as well. So that guys uh so we implemented most of the features like dashboard we have the
+2:25:242 hours, 25 minutes, 24 secondsdedicated calendar now we also implemented the auto reply which is quite helpful then we have the account section where you can directly connect
+2:25:322 hours, 25 minutes, 32 secondsto any social media platform we have the billing feature as well. Okay. So you can add the billing. Now if you want to
+2:25:402 hours, 25 minutes, 40 secondsadd a setting section, you can just tell to the AI that add some feature inside the setting which can be very helpful uh for user.

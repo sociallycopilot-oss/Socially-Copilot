@@ -1,0 +1,42 @@
+---
+description: Tech stack constraints — use only the approved technologies
+alwaysApply: true
+---
+
+# Social Copilot — Tech Stack
+
+## Approved stack (do not deviate)
+
+| Layer | Technology | Do NOT substitute |
+|-------|-----------|-------------------|
+| Framework | Next.js 16 App Router | No Pages Router, no Remix, no Vite |
+| Language | TypeScript (strict) | No plain JavaScript |
+| Styling | Tailwind CSS v4 | No CSS modules, no styled-components |
+| UI | shadcn/ui + lucide-react | No Material UI, no Chakra, no Ant Design |
+| Font | Outfit (Google Fonts) | Do not change the font |
+| Auth | Clerk (`@clerk/nextjs`) | No NextAuth, no Firebase Auth |
+| Database | Neon PostgreSQL + Drizzle ORM | No Prisma, no Firebase, no MongoDB |
+| AI | Google Gemini (`@google/generative-ai`) | No OpenAI, no Anthropic |
+| Media | ImageKit | No Cloudinary, no Firebase Storage |
+| Background jobs | Inngest | No BullMQ, no Firebase Cloud Functions |
+| Email | Plunk (optional) | — |
+| Deploy | Vercel + Inngest Cloud | — |
+
+## Schema rules
+
+- All database schemas go in `src/db/schema.ts` using Drizzle ORM syntax.
+- Use `pgTable`, `text`, `timestamp`, `boolean` from `drizzle-orm/pg-core`.
+- Primary keys use `text("id").$defaultFn(() => crypto.randomUUID())`.
+- Always export inferred types: `export type Post = typeof posts.$inferSelect;`
+
+## API routes
+
+- Use Next.js App Router route handlers (`route.ts`).
+- Authenticate with `auth()` from `@clerk/nextjs/server` in every protected route.
+- Return `new Response("Unauthorized", { status: 401 })` if no userId.
+
+## Components
+
+- Use `"use client"` only when the component needs browser APIs, hooks, or event handlers.
+- Prefer server components by default.
+- Use shadcn components from `@/components/ui/` — do not build custom replacements.

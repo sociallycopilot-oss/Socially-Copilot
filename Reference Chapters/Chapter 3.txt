@@ -1,0 +1,200 @@
+Chapter 3: Setup Traycer.ai & Implement Authentication & Database Setup
+27:2427 minutes, 24 secondsNow it's time to set up a tracer.
+27:2627 minutes, 26 secondsTracer.ai is the AI product planner. It means it turns your product, your
+27:3327 minutes, 33 secondsproject into a shared structured specification.
+27:3827 minutes, 38 secondsSo if you want to build any project you can simply mention all the small uh
+27:4527 minutes, 45 secondsdetail to a tracer and then tracer will divide your complete project into a small tickets. It has variety of
+27:5227 minutes, 52 secondsdifferent um features which I'm going to walk through in a moment but make sure to click the link in the description so
+28:0028 minutesthat you'll get access to the tracer completely for free. Okay. Also tracer will give you uh all the information
+28:0928 minutes, 9 secondswhich needed in order to implement. So you don't need to write any more prompt because tracer will give you each and
+28:1628 minutes, 16 secondsevery small details in the form of tickets and then you can simply execute
+28:2228 minutes, 22 secondsthat each tickets to the to an AI and AI will implement it for you. Everything is
+28:2928 minutes, 29 secondsmentioned and struct very beautifully structured using the tracer. Now tracer has a lot of different uh features which
+28:3928 minutes, 39 secondsyou can uh anytime go to this tracer.ai and here you can find it. So basically when you enter uh your project idea
+28:4828 minutes, 48 secondsright it will divide your project into a small uh small features and for each of the feature it will create a uh tickets
+28:5628 minutes, 56 secondsfor you. Okay. And most interesting you can easily integrate with the VS Core or Claude or Codeex whichever ID platform
+29:0529 minutes, 5 secondsyou like. Okay. So make sure to click the link in the description and make sure to log into a tracer. Now you have to login with the GitHub. Once you log in you will jump onto this platform.
+29:1629 minutes, 16 secondsOkay. Here you will find all the details. Uh when you start using it you will see all the usage as well. You can
+29:2329 minutes, 23 secondseven connect to that remote MCP server like GitHub, Superbase. Okay. And if you refer to someone, you will obviously get
+29:3129 minutes, 31 secondssome reward as well. Then you can install this tracer extension directly inside the cursor or Visual Studio Code
+29:3929 minutes, 39 secondsas well. So first thing first, let's go go to the Google anti-gravity and inside this extension on the left hand side simply search tracer.
+29:5029 minutes, 50 secondsNow over here you will find this um extension. Make sure to install that.
+29:5529 minutes, 55 secondsHere we'll say trust publisher and install it. And then once it installed you will find the tracer logo on this
+30:0430 minutes, 4 secondsleft sidebar. Okay. Now simply click on it and very first thing you need to do is to sign in with the tracer. So
+30:1230 minutes, 12 secondsbasically it will open and it will verify and again it will open the Google anti-gravity. Perfect. And now you are ready to use this tracer. Pretty cool.
+30:2330 minutes, 23 secondsNow if you see the tracer had different different mode one and very popular which is the epic mode which basically break down your large idea into a
+30:3230 minutes, 32 secondsspecific uh and tickets as well and it manage end to end with an AI. It means you can once it generated the tickets it
+30:4030 minutes, 40 secondsautomatically start implementing as well. Okay it's totally up to you in which AI model you want to use to implement as well. Then it uh second
+30:4930 minutes, 49 secondsthing is a phase uh in the in the phase it will start with the conversation to clarify your intent. So once you enter
+30:5630 minutes, 56 secondsyour idea um it will ask you some question in order to get a proper
+31:0231 minutes, 2 secondsdetail. Then we have the plan mode. Um so basically based on your uh input it will plan um complete structure for you.
+31:1231 minutes, 12 secondsAnd then another we have review mode. It will review your idea. Okay. Now in this case I'm going to use an epic mode because actually that is very epic.
+31:2131 minutes, 21 secondsOkay. So let's make sure to click on it and then simply enter your idea. Now obviously um for this complete social
+31:3031 minutes, 30 secondscopilot project I already have the uh prompt written. So um as you know that we already using a neckj but along with
+31:3931 minutes, 39 secondsthat one we are going to use a clerk authentication a clerk billing for the subscription model which we are going to add later on in this particular project.
+31:4731 minutes, 47 secondsThen for AI model we are going to use a Gemini AI model inside our app but for development you can use whichever you
+31:5431 minutes, 54 secondswant. Then we are going to use a neon DB which is a posgate SQL database along with the drizzle ORM the mule MQ which
+32:0132 minutes, 1 secondis a background job and scheduleuler feature. Okay, which is open source and free to use. And then we are also going to use an image kit for a file and image
+32:1032 minutes, 10 secondsstorage and AI transformation to generate an AI image for a free. Okay.
+32:1532 minutes, 15 secondsSo all of these uh text tag which we are going to use is completely free to use.
+32:2032 minutes, 20 secondsNow based on our requirement uh I already created a prompt. Okay.
+32:2532 minutes, 25 secondsBasically in this prompt it mentioned that we want to create a social co-pilot app which can connect to a social media
+32:3332 minutes, 33 secondsplatform like Instagram, YouTube, Tik Tok, Facebook, Twitter and many more.
+32:3932 minutes, 39 secondsThen u we on that platform user can create a new post and then select a different platform where he want to post
+32:4732 minutes, 47 secondsthe same on different different platform right so that also we mentioned obviously uh it can schedule the post on a specific time. So obviously that
+32:5532 minutes, 55 secondsschedule feature we also added. Then on calendar user can see all the schedule of post also option to add an auto
+33:0333 minutes, 3 secondscomment reply or or option based on a certain keyword as well. Okay. So user can do the at uh reply as well.
+33:1133 minutes, 11 secondsObviously we want to add a paid plan and billing feature with the premium plan and the landing screen with a professional UI
+33:2033 minutes, 20 secondsdribble. Here we'll say dribble template.
+33:2633 minutes, 26 secondsOkay. So basically you can structure whatever uh way you want but make sure to provide some whatever the text tag which we selected which is I think
+33:3433 minutes, 34 secondsimportant. Okay. And then simply copy this basic prompt. Okay. This is the first time I'm adding this prompt uh to this tracer and simply paste it here.
+33:4533 minutes, 45 secondsNow tracer will do all the magic. Okay.
+33:4733 minutes, 47 secondsAnd you will never see this particular feature anywhere. And I I like it very much because in many of my application I started using this tracer feature. Okay.
+33:5733 minutes, 57 secondsNow once you click send just wait and then uh wait for the magic. Now another
+34:0434 minutes, 4 secondsthing that I wanted to tell you in IT industry in many uh companies we use a Jira tickets right. So basically we
+34:1334 minutes, 13 secondsdivide the bigger application feature into a smaller uh tickets or small work and then we execute one by one. Same
+34:2134 minutes, 21 secondsthing tracer is doing for us. Right now if you see it started generating uh the specification.
+34:2934 minutes, 29 secondsSo over obviously at the top you will see this overview. Anytime you can update okay so if you want to update anything you can just make the change.
+34:3834 minutes, 38 secondsThen these are the some text tag um which we provided okay which that also give give it to us. Then you will see an
+34:4534 minutes, 45 secondsapplication architecture. So over here if you see we have the landing page the clerk authentication then it will open a dashboard with a different different um
+34:5434 minutes, 54 secondspages and section. So everything is mentioned inside this architecture. So it also give us a proper application
+35:0235 minutes, 2 secondsarchitecture as well. Then this is a router structure for the folder. So it already mentioned how your route will
+35:1035 minutes, 10 secondslook like. Then it also added this database schema. Pretty cool, right? So over here if you see we have all the
+35:1735 minutes, 17 secondsschema. Now another important thing about the tracer that once you have all of this information and when you are
+35:2435 minutes, 24 secondsusing any paid AI agent or model to build this application uh it you already have all of this information ready. So
+35:3235 minutes, 32 secondsit will be easy and AI model will use very less tokens to generate your project. After this you will see a
+35:4035 minutes, 40 secondsfeature specification. The first thing which is a landing page and if you see it also generated the basic landing page that okay this is how um and these are
+35:4835 minutes, 48 secondsthe some section it added. If I open this see how beautifully added right I did not mention anything he just added on his own. This is just a mockup. Okay.
+35:5935 minutes, 59 secondsSo it's not a final implementation. Then uh second part is authentication.
+36:0536 minutes, 5 secondsThe third part is a dashboard layout. So let's see how it looks. See pretty cool, right? Then we have connect social
+36:1336 minutes, 13 secondsaccount section where it will connect to your different account. Then we have compost section where you can create a
+36:2036 minutes, 20 secondssocial media platform. Here you can select different different platform on which you want to post. And on the right
+36:2736 minutes, 27 secondshand side it will show you the preview and then some key behavior. Then we have content calendar at reply rules
+36:3636 minutes, 36 secondsanalytics billing feature and here you will see a connected account. Uh the free is free the premium is unlimited.
+36:4436 minutes, 44 secondsThen we have background job section that how it actually works. Okay. How to it schedule um your post and everything. So for that one it use mq uh sorry bull mq.
+36:5636 minutes, 56 secondsSo um it mention everything properly.
+37:0037 minutesThen the AI integration uh to generate the caption, generate the post everything. Then again it um updated the
+37:0737 minutes, 7 secondsfive and folder structure with all of this information and all the environment variables which needed for this
+37:1537 minutes, 15 secondsapplication. So everything beforehand it make you ready. Okay. So these are some information you needed. Um that's what
+37:2437 minutes, 24 secondsthe tracer uh is added everything to a specification section on the left hand
+37:3237 minutes, 32 secondsside. Now this nothing but this one it started creating a small tickets based on the project structure. So right now
+37:3837 minutes, 38 secondsif you see we have phase one phase 2 phase three. So you can divide your big project into a small parts. Okay. And
+37:4637 minutes, 46 secondsyou don't need to um add prompt anymore because if I open any ticket inside the ticket you will see this overview what
+37:5437 minutes, 54 secondsis the task first obviously uh I open the first ticket which is a phase one.
+37:5837 minutes, 58 secondsSo first it will install the dependency it will set up a clerk authentication then uh the clerk web hook it will also
+38:0538 minutes, 5 secondsupdate the drizzle OM and then it will create a dashboard layout. Okay. So this is the first phase that he created and
+38:1338 minutes, 13 secondsif you see based on our complete project structure we have different different um tickets and the requirements as well.
+38:2338 minutes, 23 secondsSo over here uh once all the tickets are ready and um all the specification
+38:3038 minutes, 30 secondsthings are ready then you can start implementing each tickets one by one because each ticket um contain all the
+38:3838 minutes, 38 secondsdetails and at the end um your application will be ready. Pretty cool right? So you don't need to think anything about it because tracer is
+38:4638 minutes, 46 secondsdoing everything for us and obviously uh we are going with this u execution one by one only so that it will be easy for
+38:5538 minutes, 55 secondsyou to understand. So right now let me close all of this tab okay and I'm going to show you how we are going to
+39:0339 minutes, 3 secondsimplement now. So first thing u which is this implement phase. Okay.
+39:1039 minutes, 10 secondsSo let me open a board and if you click on this open board section it will open the spec specification. Okay. So over
+39:1839 minutes, 18 secondshere you can update that anytime. Then on the below you will see a ticket. If you want to add any ticket you can just
+39:2539 minutes, 25 secondsadd your own ticket as well. uh if you need it. Okay, right now I I don't think so we need but if we need we can add it.
+39:3439 minutes, 34 secondsNow first thing let's open a phase one.
+39:3739 minutes, 37 secondsSo this is a phase one and inside this phase one if you click on this handoff so you have different different option
+39:4439 minutes, 44 secondsyou can pass the pass this phases plan or use section to just go through in a more detail you can even pass it to the
+39:5339 minutes, 53 secondscodec cla in order to start implementing. Okay. Or you can simply copy that. That's what we are going to do. But if you want to use a Google
+40:0040 minutesanti-gravity, see, we also have option to pass it to Google anti-gravity. If I click on it, see it will start and it it
+40:0840 minutes, 8 secondswill basically pass to a Google anti-gravity. But the easiest option which I want to give here uh I will skip this plan
+40:1740 minutes, 17 secondsspecification for now. Okay. But on the right hand side if you see it automatically uh added
+40:2640 minutes, 26 secondsuh whatever we want to execute right. So here it's saying uh I have a following user query that want you to help with
+40:3340 minutes, 33 secondsand it will start implementing this. So it's saying start implementing this particular document nothing but this phase one and this is the ticket number
+40:4240 minutes, 42 secondsand everything. Okay. So if I send this obviously u this Google anti-gravity's
+40:5040 minutes, 50 secondsAI agent will start executing it one by one. Okay. Now we'll wait another option if you go to the phase
+40:5940 minutes, 59 secondsone you can simply copy this and then you can simply paste it here as well.
+41:0441 minutes, 4 secondsBasically it will copy all the content and then it will start executing.
+41:0841 minutes, 8 secondsSo uh for the easiness uh I just copy all the content and send to the Google
+41:1541 minutes, 15 secondsanti-gravity's AI agent. Uh if you did not use the Google anti-gravity AI agent let me tell you that um this is similar
+41:2341 minutes, 23 secondsto VS code but over here you will find an option to enable to open the agent on the right side. Um obviously you can
+41:3241 minutes, 32 secondstype whatever you want. Here you have different mode which is a planning mode.
+41:3641 minutes, 36 secondsSo obviously it will create an implementation plan first and once you approve it then it it will start implementing. Second it has a fast mode.
+41:4541 minutes, 45 secondsIt will start executing execute as soon as you enter something right. Then you have option to uh
+41:5441 minutes, 54 secondschange this AI model. So if you see we have some free air model like Gemini 3.1 Pro uh high and low as well as clot
+42:0242 minutes, 2 secondssonet and opus which is also free but with a limited token. The flash is pretty much free. So you can use that one as well.
+42:1242 minutes, 12 secondsAnd if you see inside the plan mode uh it already give us a implementation plan. If I open it, it will basically
+42:2042 minutes, 20 secondsmention that it's installing all of this dependency and some basic detail which we mention uh inside that ticket. So
+42:2842 minutes, 28 secondstracer already gave all the instruction which needed to execute inside this particular uh step.
+42:3642 minutes, 36 secondsOkay. So we'll proceed with this ch u plan. If you want anything changes, you can simply add that. Okay. you can add
+42:4442 minutes, 44 secondsthat comment and then uh Google anti-gravities AI agent will automatically update it. So I will proceed with this plan and now we'll
+42:5342 minutes, 53 secondswait to finish the complete implementation. And now it implemented all the steps which we in uh which is
+43:0243 minutes, 2 secondsinside this phase one. So over here if you see uh inside this walk through it added the all the dependency it
+43:0943 minutes, 9 secondsinstalled all of all of these dependency as well. Then it set up a clerk authentication with a sign in and signup
+43:1543 minutes, 15 secondspage. Then it also added a neon DB uh along with the drizzle ORM. So which I'm
+43:2243 minutes, 22 secondsgoing to show you in a moment. Then it also added a dashboard layout skeleton.
+43:2743 minutes, 27 secondsOkay. And then obviously we have the NEJS 16. Now let's test each things one
+43:3343 minutes, 33 secondsby one. Also inside the environ uh file. Okay. It's added av.local file
+43:4243 minutes, 42 secondsand inside that if you see we need to add a clerk publisher key and the secret key and then we also want to add a neon
+43:5143 minutes, 51 secondsdatabase URL. Okay. So first thing first let's go back and if I go back to the local host and let's jump to the sign-in
+44:0044 minutespage. If you see we have the sign-in page as well. Currently, it uses a temporary API key from the clerk so that
+44:0944 minutes, 9 secondsyou can test it immediately, but you can even configure it. So, click the link in the description for the CL
+44:1544 minutes, 15 secondsauthentication in order to get 50,000 monthly users sign in completely for a free. Okay? So, you have to click the
+44:2444 minutes, 24 secondslink in the description to get that access. Then, uh if you never use a clerk, then let me tell you what is Clerk. Clerk is one of the best
+44:3244 minutes, 32 secondsauthentication service provider in the market. It provide a lot of different feature along with a predefined ready to
+44:4044 minutes, 40 secondsuse component in main in just one line you can have the sign in and signup page ready right also it has a session
+44:4944 minutes, 49 secondsmanagement multiffactor authentication email and SMS one-time passcode and many social sign on feature you can easily
+44:5744 minutes, 57 secondsintegrate in just one click recently clerk also introduced a billing feature where you can simply add a subscription
+45:0645 minutes, 6 secondspricing table inside your project in just one line of code and it automatically integrate all the checkout um feature inside your application.
+45:1745 minutes, 17 secondsEverything we're going to see in this project. So don't worry, make sure to click the link in the description and then navigate to the dashboard. If you
+45:2545 minutes, 25 secondsdon't have an account, make sure to create a new account over here. I'm going to create a new application. Give the application name
+45:3545 minutes, 35 secondsand then you have option to enable whichever sign on option you want. Okay.
+45:4045 minutes, 40 secondsOnce you enable it on the right hand side you will see how it actually look.
+45:4545 minutes, 45 secondsThis is the preview of your sign in or sign up page. Simply click on create application. Once you create the
+45:5345 minutes, 53 secondsapplication uh you don't need to follow this step because we already uh uh set up. So you don't need to worry about
+46:0046 minutesthat. But over here we need this clerk API key. So I will copy this as it is. And then I'm inside this env.local file.
+46:0846 minutes, 8 secondsI'm going to replace it and then save it. Next important thing we need to set up is a neon database URL. Okay. So in
+46:1746 minutes, 17 secondsorder to set up this neon db first thing let's go to the neon.com. Now neon provide you the free Postgate SQL
+46:2546 minutes, 25 secondsdatabase. I will put the link in the description. Make sure to click it to get a free access. inside this progate
+46:3246 minutes, 32 secondsSQL database um you can obviously scale it depends on your requirements it's uh it's a completely scalable and very easy
+46:4046 minutes, 40 secondsto in integrate simply uh log into a account if you don't have account make
+46:4646 minutes, 46 secondssure to create a new neon account inside that uh create a new project I already have the project created I'm going to
+46:5546 minutes, 55 secondsuse existing one and then in order to create a new database simply click on this connect button button then keep everything as it is just under the
+47:0347 minutes, 3 secondsdatabase you will find an option called create new DB and then give the database name
+47:1047 minutes, 10 secondsso over here we'll say social copilot and then I will simply click on create account then you already see this
+47:1747 minutes, 17 secondsconnection string but here you will see a different different option as well right now we just want a connection string so I will copy this connection
+47:2547 minutes, 25 secondsstring as it is and then I will paste it here and then save it and that's how your neon db URL is also ready. After
+47:3447 minutes, 34 secondsthis we need to generate a web hook uh secret key. So if inside this walk through it already mentioned that it
+47:4247 minutes, 42 secondscreated a clerk web hook and then it utilized svix to verify web hook signature securely. Now in order to add
+47:5147 minutes, 51 secondsthis uh web this is nothing but a clerk web hook secret key which you can get it
+47:5847 minutes, 58 secondsby just going to the clerk dashboard go to the configuration and inside that under the developer section you will go
+48:0548 minutes, 5 secondsto this web hook. Now this is important because whenever new user is sign in or sign up to our platform, we want to save
+48:1348 minutes, 13 secondsa user information to our database and this web hook will trigger whenever the new signup uh is created. Okay, means
+48:2248 minutes, 22 secondsnew user is joined. Now inside this add endpoint, you need to add the endpoint.
+48:2748 minutes, 27 secondsNow basically you cannot add a local host as your endpoint. Okay, so you need to have a proper URL. So in order to get
+48:3648 minutes, 36 secondsthis proper URL, simply go to this ngrock.com which is a free uh gateway. Okay. So I
+48:4448 minutes, 44 secondswill create uh I will just sign in. Uh if you don't have an account, make sure to create a new account or sign in with a Gmail accounts. And then uh first
+48:5348 minutes, 53 secondsthing you need to install this ngrock if you don't have already. Now I'm using Mac OS and in my case I already
+49:0049 minutesinstalled. So I will copy this O token and then inside the terminal
+49:0749 minutes, 7 secondsI am going to paste it. So I will add a new terminal and I will paste it. So once the authentication token is saved
+49:1549 minutes, 15 secondssimply copy this nro http and instead of 80 you need to provide your port number
+49:2249 minutes, 22 secondswhich is 3000 and then hit enter. Right now um we got an error because I am already using in another system. So I
+49:3049 minutes, 30 secondswill just pause this. So basically uh with the free account uh you only have
+49:3749 minutes, 37 secondsyou can only run one tunnel. So I created with a different account. I will set up this o token now
+49:4449 minutes, 44 secondsand then I will start it. And if you see we got this URL. Simply copy this URL. If I
+49:5249 minutes, 52 secondsopen this URL in new tab so I don't think so is copy properly.
+50:0250 minutes, 2 secondsSo let's copy that and paste it. So okay it look like our
+50:0950 minutes, 9 secondslocal host is running that's good or just click on vis site and if you see now our application is running on the
+50:1650 minutes, 16 secondsproper URL now copy this URL and then inside your clerk dashboard you have to
+50:2350 minutes, 23 secondsadd it inside your endpoint URL but you have to give the clerk web hook uh API
+50:3050 minutes, 30 secondsendpoint. So if you see inside this API folder we have webbook folder and inside that we have clerk. So I will say over
+50:3850 minutes, 38 secondshere / API/ webhbook/cler okay so make sure it's a web hooks. So
+50:4750 minutes, 47 secondsmake sure it's web hook and then under the subscribe event just search as user and here you have to select all of this
+50:5450 minutes, 54 secondsoption because whenever user create or delete or update it will trigger our uh this particular webbook okay and then I
+51:0351 minutes, 3 secondswill click on create once you create you will get this secret key just simply copy this secret key as it is and then
+51:1151 minutes, 11 secondspaste it inside your envir all the require ired uh key for our
+51:1951 minutes, 19 secondsapplication. Okay. Now if I go back and if I go to the signin page.
+51:2751 minutes, 27 secondsNow if you go to the uh this nrog domain/sign in you will not see the clerk uh sign in right similar to the
+51:3651 minutes, 36 secondslocal host. The reason is sometimes nej blocks the third party URL. Okay. So for
+51:4451 minutes, 44 secondsthat one simply go to the next doconfig.js and here you have to mention the allow dev origins. So inside that
+51:5351 minutes, 53 secondsyou can pass the origin or domain. So I will just copy this domain. Don't copy this http just copy this domain save it
+52:0252 minutes, 2 secondsand then refresh it. Once you refresh you will see you can able to sign in using this clerk component. Okay. Once
+52:1152 minutes, 11 secondsyou sign in, let's sign in. Perfect. And then it will show
+52:1852 minutes, 18 secondsyou as a sign in. Okay. Obviously, we don't have any component built. But if I navigate to a dashboard, we will see the
+52:2652 minutes, 26 secondsbasic dashboard skeleton. This is not workable. This is just a dummy data. But now we have the proper dashboard with a
+52:3452 minutes, 34 secondsall the sidebar and the dashboard basic layout as well. Okay. So that's
+52:4152 minutes, 41 secondshow u we successfully set up all the dependency. It installed it as well.
+52:4852 minutes, 48 secondsAlso we created a clerk authentication key so that user can authenticate in our application and also set up a neon pgate
+52:5852 minutes, 58 secondsSQL database. If you have any question, any doubt inside this phase one then let me know in the comment section because
+53:0653 minutes, 6 secondsin the next chapter we are going to move to the phase two which is nothing but implementing a landing page.

@@ -1,0 +1,134 @@
+Chapter 17: Connect To Youtube
+2:32:012 hours, 32 minutes, 1 secondNow let's connect a YouTube social platform to this app so that any user can connect to our application. So I
+2:32:092 hours, 32 minutes, 9 secondswill go back to the anti-gravity and then simply I'm going to tell to that AI
+2:32:162 hours, 32 minutes, 16 secondsagent. Now inside accounts I want
+2:32:222 hours, 32 minutes, 22 secondsto connect YouTube account from this app. So
+2:32:322 hours, 32 minutes, 32 secondsadd implementation or add logic to connect YouTube account.
+2:32:422 hours, 32 minutes, 42 secondsAlso make sure not to implement mock or placeholder.
+2:32:522 hours, 32 minutes, 52 secondsUse actual API of call also give me steps
+2:33:032 hours, 33 minutes, 3 secondsto configured inside GCP. Okay. Now hit enter. So two
+2:33:102 hours, 33 minutes, 10 secondsthings we uh tell to told to a agent that first implement the logic to connect uh to the YouTube and second is
+2:33:182 hours, 33 minutes, 18 secondsuh the stepby-step instruction to configure inside the Google cloud platform. Remember it's a free to use so
+2:33:252 hours, 33 minutes, 25 secondsyou don't need to pay anything okay it will uh just we need to create some API keys which will we need to add inside
+2:33:342 hours, 33 minutes, 34 secondsfile. Now we'll wait for the implementation plan and our implementation plan is ready. So if I open it,
+2:33:422 hours, 33 minutes, 42 secondsyou will see that it will start implementing the authentication. Um it will add a YouTube helper similar like a
+2:33:492 hours, 33 minutes, 49 secondsTwitter helper which we already have for the Twitter Twitter. Okay, let's proceed with this implementation plan and then we'll wait for the uh final result. And
+2:33:582 hours, 33 minutes, 58 secondsif you see it's also implemented. Let's uh go through this walk through uh steps. Okay. So, first thing it added
+2:34:072 hours, 34 minutes, 7 secondsthis YouTube o helper which help us to connect to your YouTube account. Then um we have to exchange the token right. So this implementation is already uh done.
+2:34:192 hours, 34 minutes, 19 secondsSo obviously there are some GCP configuration tape uh which we need to u follow in order to enable this YouTube data API and then add the key for it.
+2:34:322 hours, 34 minutes, 32 secondsBut for now if I go back and let me refresh this screen and if I click on connect you will see it's navigating but
+2:34:392 hours, 34 minutes, 39 secondsit's saying the access is blocked but at least it's navigating to a Google or Gmail account. Okay. Now in order to
+2:34:472 hours, 34 minutes, 47 secondsgenerate this Google client ID and the secret key let me copy that and paste it insidev file.
+2:34:562 hours, 34 minutes, 56 secondsSo at the bottom I will paste this. Now we need to add this dot u inside the env file and make sure to generate this
+2:35:042 hours, 35 minutes, 4 secondsclient ID. So first thing first we'll go to the GCP console and then we need to enable the YouTube data API. Now once you are on the GCP cloud right simply
+2:35:132 hours, 35 minutes, 13 secondssearch YouTube API okay over here you will find this option called YouTube data API 3 then if it's not enabled make
+2:35:222 hours, 35 minutes, 22 secondssure to enable in my case it's already enabled okay but you will get an button uh called enable and just click on it and then it will enable for you next
+2:35:312 hours, 35 minutes, 31 secondsstep let's go to this option and click on this API and services inside this API
+2:35:382 hours, 35 minutes, 38 secondsand services you need to add the O consent screen first. Okay. So just click on it. O consent screen is nothing
+2:35:462 hours, 35 minutes, 46 secondsbut when user want to connect your application, it will ask you do you really want to allow uh to give access
+2:35:522 hours, 35 minutes, 52 secondsto this application. Now inside that I already have the consent screen created.
+2:35:582 hours, 35 minutes, 58 secondsBut over here you'll get an option to create a new consent screen. Okay. Now once it is created right make sure to
+2:36:062 hours, 36 minutes, 6 secondsselect the application type as a web and then uh select the different consent permission options. So if I go over here
+2:36:142 hours, 36 minutes, 14 secondsyou'll see the different scope. Okay. So one is YouTube read only upload and many others. So you can select all of them.
+2:36:232 hours, 36 minutes, 23 secondsUh then we have this branding page where you can upload your logo and everything.
+2:36:282 hours, 36 minutes, 28 secondsThe authorized domain as well. uh so which are the domain are authorized that domain name you can also mention inside this uh branding section then over here
+2:36:372 hours, 36 minutes, 37 secondsyou can add your local host um domain for the testing purpose so I will add this domain and I don't think so this
+2:36:462 hours, 36 minutes, 46 secondsdomain is valid so let me remove that and let uh keep like this for now if
+2:36:532 hours, 36 minutes, 53 secondsneeded we can add it later on after that under the audience you need to add a test user. Now I already added some test
+2:37:012 hours, 37 minutes, 1 seconduser. You just need to click add test user and add the Gmail ID where you want to test. Okay. So obviously you can add a Gmail which has the YouTube account
+2:37:102 hours, 37 minutes, 10 secondsconnected so that you can test it very easily. After this um we need to create a new O client ID. So click on create
+2:37:192 hours, 37 minutes, 19 secondsclient and inside this we need to add a web application. Give the application name. So we'll say social copilot then authorize JavaScript origin right.
+2:37:322 hours, 37 minutes, 32 secondsSo over here either I don't know whether local host will work or not. So local is working and authorize redirect URL will
+2:37:392 hours, 37 minutes, 39 secondsbe local 3000 and inside our walk through as well it already mentioned. So I will copy this authorize redirect URL
+2:37:482 hours, 37 minutes, 48 secondsas well as it is. Okay. But later on once you move this to a production make sure to add your actual domain and then
+2:37:552 hours, 37 minutes, 55 secondssimply click create. Once you create you will get a client ID and client secret key. So I will just paste that inside this client ID and client secret key.
+2:38:072 hours, 38 minutes, 7 secondsNow remember one thing once you copy this secret key u and paste it and once you close this window it will not
+2:38:142 hours, 38 minutes, 14 secondsvisible the client secret key. Okay, you have to make sure you will copy that very first time. Sometimes it just not
+2:38:222 hours, 38 minutes, 22 secondsshow. Okay, then after that you will see a data access option where you can add a different different scope. So for
+2:38:302 hours, 38 minutes, 30 secondsexample, if I go to this add uh scope and just search YouTube over here you'll find a different
+2:38:372 hours, 38 minutes, 37 secondsdifferent YouTube option. Now as per the AI agent recommendation it's saying that okay let's add a read only upload and
+2:38:442 hours, 38 minutes, 44 secondsprofile. So we have this o read only. Then we have the upload
+2:38:522 hours, 38 minutes, 52 secondsand we need to add this user info profile.
+2:38:562 hours, 38 minutes, 56 secondsSo I will just search this. I don't know which is there or yeah it's there. So I will add that
+2:39:032 hours, 39 minutes, 3 secondsone as well. But for comment and all uh the recommendation is to use this one.
+2:39:092 hours, 39 minutes, 9 secondsOkay. So I will add this one as well and then click update. So over here if you see all the scope is now added. So these
+2:39:182 hours, 39 minutes, 18 secondsare some sensitive scope. Obviously for this scope this sensitive scope you need to get the permission if you want to publish this app. Okay I think that's
+2:39:262 hours, 39 minutes, 26 secondsall and then simply click save. Once you save we'll go to the verification center where you can start the verification of your application once you want to deploy
+2:39:352 hours, 39 minutes, 35 secondsthis app. Right now obviously we are in the testing mode so you don't need to worry about that.
+2:39:432 hours, 39 minutes, 43 secondsAnd then I think that's all we need. So let's go back and make sure you finished all of these steps. Now once it is
+2:39:522 hours, 39 minutes, 52 secondsimplemented we can test it out. Make sure uh the redirect URL we are using this local 3000. So inside the envu file
+2:40:002 hours, 40 minutesyour next app public app URL will change this to local 3000. Obviously once it is in production then um we'll update with
+2:40:082 hours, 40 minutes, 8 secondsthe actual domain because previously we are using the ngrock URL but right now we updated to local 3000. So make sure to update it for the testing purpose.
+2:40:192 hours, 40 minutes, 19 secondsNow inside the account we'll click connect and if you see it giving me option to connect with the Gmail account
+2:40:292 hours, 40 minutes, 29 secondsthen over here obviously we are in the testing mode. So you will see this window but once you are in the um production mode you will not see. So
+2:40:382 hours, 40 minutes, 38 secondslet's click continue and it's saying that you are signing to this particular project. Later on we can change this project name. We'll say continue and
+2:40:462 hours, 40 minutes, 46 secondsthen it will give you an option. See it giving us to manage your YouTube video and view your YouTube account. So make
+2:40:532 hours, 40 minutes, 53 secondssure to select this all and then click continue and then it will redirect back to your
+2:41:012 hours, 41 minutes, 1 secondaccount page. And now you will see your YouTube account is now connected. So this is the account which I connected to the YouTube and then it's showing it as
+2:41:102 hours, 41 minutes, 10 secondsa connected. Perfect. So that's what we want. Right. So that's how you have to connect your YouTube account as well.
+2:41:162 hours, 41 minutes, 16 secondsNow when you try to create a post right right now if you see we are getting error and it just saying that you are
+2:41:232 hours, 41 minutes, 23 secondstrying to display the image from this host name. So you need to make sure this host name you will add inside your
+2:41:332 hours, 41 minutes, 33 secondsuh next.config.ts file. So along with the other we need to add it because our profile image it's
+2:41:402 hours, 41 minutes, 40 secondsrendering from that particular host name.
+2:41:442 hours, 41 minutes, 44 secondsSo okay we also have another one I believe.
+2:41:522 hours, 41 minutes, 52 secondsOkay. So added some extra line. So maybe that's the reason why it's showing same error error. And now if you see we have
+2:42:002 hours, 42 minutesthe YouTube and we have money beast option. Obviously this is for the YouTube and here you will see on the right hand side the preview and then you
+2:42:082 hours, 42 minutes, 8 secondscan type it. Perfect. Right. So that's how you have to show if you select both then you will see both the uh post preview at the same time. Okay.
+2:42:182 hours, 42 minutes, 18 secondsObviously this is the YouTube view. This is the Twitter view and then you can simply schedule it. on the bottom side you will see an option as well. Pretty
+2:42:262 hours, 42 minutes, 26 secondsnice, right? So that's how guys you have to uh connect your YouTube account. All other things you need to make sure to
+2:42:342 hours, 42 minutes, 34 secondsupdate it. For example, once you schedule this post, you have to make sure the schedule logic for the YouTube also work. Okay, right now we are just
+2:42:442 hours, 42 minutes, 44 secondsimplemented to connect the YouTube platform. But we did not have implementation for the YouTube. So let's
+2:42:502 hours, 42 minutes, 50 secondsgo ahead and quickly add it. So over here, so if I go back to the ingest or let's go to the inest function.
+2:43:012 hours, 43 minutes, 1 secondInside this inest function, we'll say in inest function implement
+2:43:102 hours, 43 minutes, 10 secondslogic to schedule YouTube post/ video.
+2:43:172 hours, 43 minutes, 17 secondsOkay. So basically user can even upload a YouTube or video as well but even you
+2:43:242 hours, 43 minutes, 24 secondscan restrict that you can just upload the post as well. Okay, it's totally up to you. YouTube post/ video and
+2:43:342 hours, 43 minutes, 34 secondsmake sure not to add just mock
+2:43:402 hours, 43 minutes, 40 secondsdata. Make sure to implement
+2:43:472 hours, 43 minutes, 47 secondsactual logic also the at reply should work right. So also add comment.
+2:43:572 hours, 43 minutes, 57 secondsSo that comment will be inside I think comment monitor. Maybe this one is the one. I also add
+2:44:062 hours, 44 minutes, 6 secondsauto at comment feature for YouTube.
+2:44:142 hours, 44 minutes, 14 secondsSo make sure to add that two along with other social
+2:44:222 hours, 44 minutes, 22 secondsplatform and then hit enter. So these three two things very important and that's what we added. Now we'll wait. Now few things
+2:44:322 hours, 44 minutes, 32 secondsremember uh it it you have to make sure if you want to upload the post or video you have to attach the media otherwise it will just uh add it as a post. Okay.
+2:44:442 hours, 44 minutes, 44 secondsBut if you really want to know how to uh post a video on YouTube or on Tik Tok, you can watch my AI short video
+2:44:522 hours, 44 minutes, 52 secondsgenerator and scheduleuler platform where I explain how to schedule it on YouTube and the Tik Tok as well. Okay,
+2:44:592 hours, 44 minutes, 59 secondsthis is the best way to uh implement some SAS application which can make you money. Okay, so in this application uh you will generate an AI short video
+2:45:082 hours, 45 minutes, 8 secondsusing an AI along with the voice uh images video and then you can schedule it automatically on the YouTube.
+2:45:172 hours, 45 minutes, 17 secondsHere we have the implementation plan and inside the implementation plan um if I go at the top so it will add an or let
+2:45:262 hours, 45 minutes, 26 secondsme I close it. I think that's the old one. Okay, this is the new one. So, it will update the implementation fun uh inject function for the publishing post
+2:45:342 hours, 45 minutes, 34 secondsfor the YouTube. Um it uses a video URL from the media URLs and post content as the video description.
+2:45:432 hours, 45 minutes, 43 secondsSo over here um let's add an option
+2:45:492 hours, 45 minutes, 49 secondsfor now just or let's say um if no media
+2:45:572 hours, 45 minutes, 57 secondspresent or maybe u what you can do you can add an option add option inside
+2:46:052 hours, 46 minutes, 5 secondscomposer when user select YouTube as
+2:46:122 hours, 46 minutes, 12 secondsplatform Then add switch or add checkbox to post as
+2:46:222 hours, 46 minutes, 22 secondsvideo or just simple post.
+2:46:282 hours, 46 minutes, 28 secondsIt means not video. Okay. So we can add this comment. I think other than that everything's look good to me. So let's proceed with this implementation plan.
+2:46:392 hours, 46 minutes, 39 secondsAnd now we'll wait and sit relax uh to finish this complete implementation. Now it's implemented. Let's accept these
+2:46:462 hours, 46 minutes, 46 secondschanges. And then inside the walk through you can see what are the things he added. Okay. So basically if I go
+2:46:542 hours, 46 minutes, 54 secondsback when I select the YouTube as a platform you will see this option whether you want to post it as a video or not. You can just disable if you
+2:47:012 hours, 47 minutes, 1 seconddon't want to post as a um YouTube video. You can add a caption
+2:47:092 hours, 47 minutes, 9 secondsapp download and then let's generate.
+2:47:142 hours, 47 minutes, 14 secondsOnce you have that you can even upload the media if you want or you can skip it and then you can schedule your post.
+2:47:222 hours, 47 minutes, 22 secondsOnce you done on the right hand side you can see the preview and then click on schedule post.
+2:47:292 hours, 47 minutes, 29 secondsOnce the post is scheduled you can go to the calendar and verify. So I don't think so it's showing any post schedule.
+2:47:382 hours, 47 minutes, 38 secondsSo basically um it did not schedule because we have some database changes which we
+2:47:472 hours, 47 minutes, 47 secondsdid not push. So we need to push that changes.
+2:47:512 hours, 47 minutes, 51 secondsSo I will just run command npx drizzle get push and then it will push your changes.
+2:48:022 hours, 48 minutes, 2 secondsOkay. Once changes are applied, obviously you can verify. So if I go to this result studio, we'll open that in a
+2:48:112 hours, 48 minutes, 11 secondsnew tab and then you will see some of the new tables get added. And now let's try this out.
+2:48:192 hours, 48 minutes, 19 secondsSo let me fill up this form again. And now let's click on schedule post. And if you see the post is scheduled and you
+2:48:272 hours, 48 minutes, 27 secondswill see the YouTube, right? Obviously you can view that one. If you want to edit, you can edit it and you can see all of these changes under the all post
+2:48:362 hours, 48 minutes, 36 secondssection. You will see the YouTube post is now scheduled.
+2:48:402 hours, 48 minutes, 40 secondsYou can even verify by going to the ingest and you will see inside the queue this post is already in the queue means at the specific time it will post on the
+2:48:492 hours, 48 minutes, 49 secondsYouTube. So that's how you have to add it. Same with the auto reply. So if I go to this auto reply create a new rule and
+2:48:572 hours, 48 minutes, 57 secondshere you can select your YouTube account. Then you have option uh you can even match with the keyword or you can
+2:49:042 hours, 49 minutes, 4 secondsadd any comment and AI will help us to add a comment. Now if you select the YouTube as a platform then only it will
+2:49:112 hours, 49 minutes, 11 secondsonly send u or add a comment on the YouTube otherwise it will not add any comment and once you save obviously from
+2:49:192 hours, 49 minutes, 19 secondsnext time it will um start adding the comment at specific time right and obviously it will not run immediately but it will only run every 15 minutes.
+2:49:292 hours, 49 minutes, 29 secondsSo inside the function we have the command monitor and you can even verify the logic by going to this workers
+2:49:372 hours, 49 minutes, 37 secondscommand monitor and you can verify that YouTube is implemented or not. Okay, if I search you will see the account
+2:49:442 hours, 49 minutes, 44 secondsplatform is YouTube and here you will see the logic is already implemented to reply to the YouTube result. So that's
+2:49:532 hours, 49 minutes, 53 secondshow you have to implement if you have any question any doubt uh related to this uh connecting a YouTube platform and implementing a logic to auto
+2:50:022 hours, 50 minutes, 2 secondsschedule a post on YouTube or auto reply on a YouTube then uh let me know in the comment section. Okay.

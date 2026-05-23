@@ -1,0 +1,105 @@
+Chapter 13: Subscription Pricing
+2:08:412 hours, 8 minutes, 41 secondsNow next let's implement the billing section. So inside the phase 7 uh we are going to add a billing and subscription
+2:08:492 hours, 8 minutes, 49 secondsmodel. Now in this one obviously we are going to use a clerk billing. Okay. And then we are going to uh enforce the plan if user want to go with some paid plan.
+2:08:592 hours, 8 minutes, 59 secondsUm we already have the client secret key. Oh sorry the clerk secret key inside our env file and we have to add
+2:09:082 hours, 9 minutes, 8 secondsthis clerk billing web hook as well so that it will update to our database once user uh subscribe to our any plan it
+2:09:162 hours, 9 minutes, 16 secondswill create a new page called billing/page.tsx tsx under the dashboard and there are few more details you will
+2:09:232 hours, 9 minutes, 23 secondsfind. Now you can uh it's totally up to us that how many plan we want to add and depends on that one. Um
+2:09:312 hours, 9 minutes, 31 secondsit will you can easily subscribe. Uh now once this is implemented I will tell you how can we set up the subscription table
+2:09:382 hours, 9 minutes, 38 secondsfeatures and everything. Okay. So let's copy this as it is.
+2:09:462 hours, 9 minutes, 46 secondsThen inside our AI agent I will create a new page and simply paste it here. So now just wait uh for the implementation
+2:09:552 hours, 9 minutes, 55 secondsand once it is implemented then we're going to test each of these acceptance criteria. Now in meantime you can simply
+2:10:032 hours, 10 minutes, 3 secondsgoing to create a plan. So I will navigate to the let me go back over here and we'll navigate to the clerk I
+2:10:112 hours, 10 minutes, 11 secondsalready have open. Now inside the clerk go to the configuration section and inside the config you will find an
+2:10:182 hours, 10 minutes, 18 secondsoption called billing. Okay. So inside this go to the setting option you have to enable the user billing and then you
+2:10:252 hours, 10 minutes, 25 secondshave to create a new plan. First uh I will save this and then we going to
+2:10:332 hours, 10 minutes, 33 secondscreate some plans. Okay. So it's totally up to you how many plan you want to create. So first
+2:10:422 hours, 10 minutes, 42 secondswe'll add uh we need to give a plan name. So we'll say free.
+2:10:482 hours, 10 minutes, 48 secondsI will just make sure because sometimes uh it already included. I will keep everything as it is in the free plan.
+2:10:552 hours, 10 minutes, 55 secondsBut you can add a feature. Let's say to social media account.
+2:11:052 hours, 11 minutes, 5 secondsThen here we can add limited.
+2:11:122 hours, 11 minutes, 12 secondsLet's create another plan. I will name it as a pro. You can add a description if you want. You can also provide a free trial but in this case I'm not going to
+2:11:202 hours, 11 minutes, 20 secondsadd a free trial. Now free trial feature is nothing but when you add a free trial for example let's say 2 days. So two
+2:11:272 hours, 11 minutes, 27 secondsdays user can use it for free but after that it automatically charge to the user. You don't need to worry about handling all of these things because
+2:11:352 hours, 11 minutes, 35 secondsclerk billing is already taking care of that. Then you can provide a monthly pricing for it. And then once that is
+2:11:432 hours, 11 minutes, 43 secondsdone, you can add some features. So whatever the feature you want to add. So over here we'll say connect five social media accounts.
+2:11:532 hours, 11 minutes, 53 secondsSo this is one of the feature. Then I will add few more feature.
+2:12:002 hours, 12 minutesAnd once you created all of this feature simply save it. And now I have two plans. So I will go to this billing
+2:12:072 hours, 12 minutes, 7 secondssetting. And inside this subscription plan you will see one is a free plan and other is a pro plan. Now inside the
+2:12:142 hours, 12 minutes, 14 secondssetting uh once you move to the production you can connect to your stripe account but right now I will I will uh stay with the clerk payment
+2:12:232 hours, 12 minutes, 23 secondsgateway uh because in back end they are already connecting with the stripe as well. uh in development obviously you
+2:12:302 hours, 12 minutes, 30 secondscan test this feature but let's wait for our uh implementation and once it is implemented you can go ahead and check
+2:12:382 hours, 12 minutes, 38 secondsthis new option on the sidebar called billing and inside that you will find an option obviously the user is on the free
+2:12:462 hours, 12 minutes, 46 secondsplan so that's why he can just post some limited number of post and then he can also connect to the limited uh accounts
+2:12:532 hours, 12 minutes, 53 secondsas well okay also uh it Make make sure that whatever the restriction we applied it is also
+2:13:022 hours, 13 minutes, 2 secondsapplied to the all the functionality. It will not just adding a billing feature but it also updating and restrict restricting the user from uh accessing
+2:13:122 hours, 13 minutes, 12 secondsthe paid feature. Okay. So for free user obviously free user have some limitation. Paid user can access most of
+2:13:182 hours, 13 minutes, 18 secondsthe things and our walkthrough is also ready. So obviously it made lot of changes and inside that we'll find all
+2:13:262 hours, 13 minutes, 26 secondsof these u feature that is added.
+2:13:332 hours, 13 minutes, 33 secondsSo now if I go back uh to this billing the pricing table is not showing under the billing section but you can easily
+2:13:422 hours, 13 minutes, 42 secondsadd it. So I will go to this billing route inside the page.tsx tsx maybe
+2:13:502 hours, 13 minutes, 50 secondsuh just below this history I'm going to add one component called pricing table which is directly from the NexJS and if
+2:13:592 hours, 13 minutes, 59 secondsI add that let me refresh this screen so it's not working inside this billing
+2:14:092 hours, 14 minutes, 9 secondsthat's because we need to uh put it inside the client component so maybe Inside the component folder under the
+2:14:172 hours, 14 minutes, 17 secondsbilling we have this upgrade model section and inside this we have this upgrade now button and on
+2:14:262 hours, 14 minutes, 26 secondsthe click of it it will open the dialogue and now over here if you see we have this plan section obviously on
+2:14:332 hours, 14 minutes, 33 secondsclick of upgrade is navigating to that section and this pricing table is already added by the clerk component so
+2:14:402 hours, 14 minutes, 40 secondsyou don't need to implement it uh separately and once Once I click on subscribe, it will open the check out
+2:14:482 hours, 14 minutes, 48 secondspage directly inside your uh application. Right now I can pay with the test card but you can um
+2:14:572 hours, 14 minutes, 57 secondsin production you can enter the card details and then it will start um subscribing to the platform. Over here
+2:15:042 hours, 15 minutes, 4 secondsif you see we are on the free plan but once we active let's test this out. So we'll say pay with the test card and once you make a payment you will see it
+2:15:132 hours, 15 minutes, 13 secondsswitch to the pro plan. Perfect. You can even manage this uh from your profile section if uh so over over here at the
+2:15:222 hours, 15 minutes, 22 secondsbottom we have option called manage account inside the billing you will see your current billing cycle the statement and payment. So everything is added
+2:15:302 hours, 15 minutes, 30 secondsinside the clerk component and you don't need to manage in separately or you don't need to implement separately.
+2:15:362 hours, 15 minutes, 36 secondsOkay. So because payment is a very important part of any application which is handled by this uh clerk component.
+2:15:452 hours, 15 minutes, 45 secondsNow another important thing even though if you move to this pro plan see we still have the current plank showing as a free that's because inside the clerk
+2:15:542 hours, 15 minutes, 54 secondswe need to enable the web hook for the subscription. We already added the web hook. So under the developer we have the web hook. We added the webbook for a
+2:16:022 hours, 16 minutes, 2 secondssign in uh sign up. But for this webbook along with this user created we need to
+2:16:092 hours, 16 minutes, 9 secondsadd few more events. Okay. So inside that I will say subscription and you can add all of these subscription things.
+2:16:172 hours, 16 minutes, 17 secondsOkay. Um so if user is active or new subscription is created at that time the event will occur because the logic or
+2:16:262 hours, 16 minutes, 26 secondsweb hook implementation is already implemented and definitely you can verify it by going to this app inside
+2:16:342 hours, 16 minutes, 34 secondsthat go to this API go to the web hook and inside the route you will see we
+2:16:412 hours, 16 minutes, 41 secondshave the subscription as well. Okay. So over here if subscription is created or
+2:16:482 hours, 16 minutes, 48 secondsevent type is subscription updated then this particular logic will execute. Now in order to test this again I will go to
+2:16:552 hours, 16 minutes, 55 secondsthis billing section and I will just delete this user. So let's go ahead and
+2:17:042 hours, 17 minutes, 4 secondscancel this subscription so that you can again test this out. Now if you see if I refresh it, it should move to this free
+2:17:122 hours, 17 minutes, 12 secondsplan again. Okay, I think I just cancelled the subscription. I need to end this subscription.
+2:17:212 hours, 17 minutes, 21 secondsAnd once you end this subscription currently if you see it's showing free as a active one but now if I subscribe
+2:17:292 hours, 17 minutes, 29 secondsagain and click continue uh and refresh it.
+2:17:402 hours, 17 minutes, 40 secondsIt look like um it's still showing free plan but you can verify by going to this configuration.
+2:17:462 hours, 17 minutes, 46 secondsGo to the API key or not API key inside the developer. go to the web hook and inside the web hook make sure the domain
+2:17:542 hours, 17 minutes, 54 secondsis correct and you can even see the logs. So right now the event item active updated is triggered.
+2:18:082 hours, 18 minutes, 8 secondsSo that's where uh let's me go inside.
+2:18:112 hours, 18 minutes, 11 secondsSo right now if you see the user uh subscription update is failed somehow
+2:18:172 hours, 18 minutes, 17 secondsfor some reason. So maybe what we can do we can check the console and we'll see
+2:18:252 hours, 18 minutes, 25 secondswhy it actually failed. So it look like our database column something is missing which is related to a database. So maybe
+2:18:332 hours, 18 minutes, 33 secondswe can update our DB by using this npx diesel kit push command. And it's saying the it's did not detect any changes.
+2:18:462 hours, 18 minutes, 46 secondsBut let me copy this complete error. Okay.
+2:18:512 hours, 18 minutes, 51 secondsAnd this error you can simply paste uh inside your AI agent. Okay. AI agent will take care of everything there.
+2:19:032 hours, 19 minutes, 3 secondsAnd you can even mention that subscription um webbook is failing. Now after updating we can test this now.
+2:19:102 hours, 19 minutes, 10 secondsSo we are on the free plan. So let's subscribe.
+2:19:152 hours, 19 minutes, 15 secondsSo I will pay the amount and once you make the payment I will go back to this clerk dashboard and I will check that
+2:19:242 hours, 19 minutes, 24 secondsthe web hook is successfully uh executed or not. And if you see the subscription is executed. It's showing
+2:19:312 hours, 19 minutes, 31 secondssucceed. If I refresh this screen, uh it's totally showing the free. But if I go to a database, we'll check whether
+2:19:402 hours, 19 minutes, 40 secondsthe subscription is get added or not. So right now, if you see the subscription get added, but it's showing it as a free plan. And we need to it's supposed to
+2:19:482 hours, 19 minutes, 48 secondsupdate to a paid plan. You can mention agent once user is subscribed then
+2:19:562 hours, 19 minutes, 56 secondsupdate the uh sub status / plan and plan
+2:20:052 hours, 20 minutes, 5 secondsto active one active. So over here um we need to provide a plan name. Okay. So if
+2:20:122 hours, 20 minutes, 12 secondsyou see it's updated. It takes some time. It took some time but basically it's updated. That's weird. So if I refresh it, it's still showing free.
+2:20:242 hours, 20 minutes, 24 secondsBut let me try this out.
+2:20:282 hours, 20 minutes, 28 secondsThere is something uh going on in the background. Uh that's pretty weird.
+2:20:382 hours, 20 minutes, 38 secondsSo maybe uh you can tell AI agent that uh once it is updated update status plan
+2:20:442 hours, 20 minutes, 44 secondsto active and paid user properly
+2:20:512 hours, 20 minutes, 51 secondsand then send it. So okay so I found the issue. So inside this current plan it's hardcoded value as a free see uh so
+2:21:002 hours, 21 minutesbasically it checking the user plan and our plan name is pro. Okay. Then it will show a paid or premium. Other way it
+2:21:092 hours, 21 minutes, 9 secondswill show a free. Um or another way that you can do it. You can just copy this premium. Go back to the clerk and inside
+2:21:182 hours, 21 minutes, 18 secondsthis clerk configuration under the billing you can simply change the plan name. Okay. So over here I will change
+2:21:262 hours, 21 minutes, 26 secondsthis to let's change this key only to premium and that should work.
+2:21:322 hours, 21 minutes, 32 secondsAnd here as well I will just make sure to update this to premium. And once you make it maybe it will work. Um obviously
+2:21:412 hours, 21 minutes, 41 secondsin database as well this plan need to be a premium. Okay. So b u there is some issue with the plan naming. Okay. So you
+2:21:502 hours, 21 minutes, 50 secondshave to make sure it's correctly mention. So everywhere we are using premium and at one place we are using
+2:21:572 hours, 21 minutes, 57 secondspro. So maybe because of that one it was not working correctly and now if you see it's showing the monthly post and it's a
+2:22:052 hours, 22 minutes, 5 secondsinfinity because user is on the premium plan now. Okay and this is active plan.
+2:22:102 hours, 22 minutes, 10 secondsPerfect. So that's how uh you have to implement it. Um next thing uh we are going to add uh that dashboard. Okay.
+2:22:212 hours, 22 minutes, 21 secondsBecause our dashboard has a just a placeholder. We need to replace that completely. But for now I hope you understand um that billing section that
+2:22:292 hours, 22 minutes, 29 secondshow it works and everything. If you have any question any doubt let me know in the comment section.

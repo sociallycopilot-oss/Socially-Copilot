@@ -1,0 +1,150 @@
+hapter 6: Connect Social Media Account (X)
+1:02:231 hour, 2 minutes, 23 secondsNow let's jump on to the phase three. So under the ticket you will you will see that uh in a phase three we need to
+1:02:301 hour, 2 minutes, 30 secondsconnect the social accounts. Okay. So in phase three if you see it will create a new route called accounts and under that
+1:02:391 hour, 2 minutes, 39 secondsaccount um you will see all the social media platform where user can easily connect to their social media account in
+1:02:471 hour, 2 minutes, 47 secondsorder to add auto at schedule post comment reply and everything. It also added that okay this is the API endpoint
+1:02:551 hour, 2 minutes, 55 secondsit will create authentication flow which is very important to connect uh your app with the authentication and there are
+1:03:021 hour, 3 minutes, 2 secondsmany other implementation page you will find it so and this is the acceptance criteria
+1:03:091 hour, 3 minutes, 9 secondsso once it is implemented you can go ahead and check it one by one so let's copy this
+1:03:161 hour, 3 minutes, 16 secondsuh requirements and then I will open the AI agent I will start with a new agent
+1:03:231 hour, 3 minutes, 23 secondsand then simply paste it here. Once you paste simply send this and then once it's sent it will start
+1:03:311 hour, 3 minutes, 31 secondsimplementing it. Now just wait and relax and then um once it is implemented we're
+1:03:381 hour, 3 minutes, 38 secondsgoing to test each of the section. Now here Google's anti-gravity AI agent also created the phase 3 implementation plan
+1:03:471 hour, 3 minutes, 47 secondsand if I open this plan you will see all of this plan section and the task as well. Now you can simply add whichever
+1:03:551 hour, 3 minutes, 55 secondsthings you want. So for example in each card we want to show a logo and everything. Okay. But sometimes in lucid
+1:04:021 hour, 4 minutes, 2 secondsuh icons. So if I go to this lucid icons which is the library which we are using for the icons. Sometimes it don't have any uh social media platform icon right.
+1:04:141 hour, 4 minutes, 14 secondsBut for that the alternative is to use a huge icon which is quite popular uh icons library. So if I go to this icon
+1:04:221 hour, 4 minutes, 22 secondsand let's search something like Instagram. Obviously, it has a paid, but you will also get a free version um for
+1:04:301 hour, 4 minutes, 30 secondsa normal icon. So, we'll go with a free version only. So, in order to add it, you can simply add a comment that use
+1:04:381 hour, 4 minutes, 38 secondsproper social media icon. If needed, use use icon for social media icons. Okay.
+1:04:441 hour, 4 minutes, 44 secondsAnd then add this comment. And other than that, I think everything look good.
+1:04:501 hour, 4 minutes, 50 secondsLet proceed with this implementation plan. And it's uh finished implementing all the requirements. Now let's go ahead
+1:04:581 hour, 4 minutes, 58 secondsand check. So under the account section you will see a social accounts and here it connected and added all the social
+1:05:071 hour, 5 minutes, 7 secondsaccounts. Not connected but added all the social account like Twitter, LinkedIn, Instagram, YouTube, Tik Tok.
+1:05:121 hour, 5 minutes, 12 secondsNow obviously for each of them you have to do some configuration so that you can any user can connect on your platform.
+1:05:201 hour, 5 minutes, 20 secondsOkay. So for example let's connect to Twitter. So I will go ahead and it will navigate you uh to the Twitter in order
+1:05:261 hour, 5 minutes, 26 secondsto connect it. And once you sign in obviously it will not connect it and it's saying something went wrong. That's
+1:05:331 hour, 5 minutes, 33 secondsbecause we don't configure our app yet with the Twitter API. Okay, which we are going to do in a moment. But first make sure that you are able to u connect it.
+1:05:461 hour, 5 minutes, 46 secondsSo let me go back over here. uh currently it only set up a Twitter and LinkedIn. So if I go back uh under this
+1:05:551 hour, 5 minutes, 55 secondswalk through over here you will see that we have the dashboard and it will go navigate to the account tab which we did it then um we have the Twitter and
+1:06:041 hour, 6 minutes, 4 secondsLinkedIn setup for now with the o provider for other it uses a mock data for example if I try to connect let's
+1:06:111 hour, 6 minutes, 11 secondssay YouTube so it connected with the mock data so it might not work if I click on it say it might not work okay
+1:06:201 hour, 6 minutes, 20 secondsbecause it's just a mock data Uh so I don't know why it's not working but anyway
+1:06:281 hour, 6 minutes, 28 secondsbut right now um our main focus is now to connect a Twitter first. Okay. Uh
+1:06:341 hour, 6 minutes, 34 secondsTwitter also has a paid uh API plan which I'm going to explain in a moment.
+1:06:401 hour, 6 minutes, 40 secondsNow once you tested all of this information uh simply you have to connect and configure each of these
+1:06:471 hour, 6 minutes, 47 secondssocial media platform. And let me show you how to do it. For example, if you want to connect a Twitter, simply search on Google like Twitter API. Uh then go
+1:06:551 hour, 6 minutes, 55 secondsto the Twitter's documentation where this you will find a developer platform.
+1:07:001 hour, 7 minutesHere uh on the top right corner, you will see a developer console. Make sure to log into your developer console. If you don't have a Twitter account, then I
+1:07:091 hour, 7 minutes, 9 secondsthink you have to create a new one in order to login. Then go to the app section and here simply click on create
+1:07:171 hour, 7 minutes, 17 secondsapp. Here give the application name. So in my case I will give uh social copilot.
+1:07:271 hour, 7 minutes, 27 secondsThen you can select a different environment. We'll keep the development for now and simply we click on create new application. Oh this is already
+1:07:351 hour, 7 minutes, 35 secondsthere. Social copilot by tube guruji and then let's create it. Once it is
+1:07:431 hour, 7 minutes, 43 secondscreated, it will give you this consumer key, secret key and the bearer token.
+1:07:481 hour, 7 minutes, 48 secondsOkay, I will close it because anytime you can access this key. So if I refresh it, you will see your app under this app
+1:07:561 hour, 7 minutes, 56 secondssection and then once you open you will find all of this key. Now main important thing you have to update this user
+1:08:051 hour, 8 minutes, 5 secondsauthentication setup which I will tell you how to do it in a moment. But first we'll verify by going to I think we need
+1:08:131 hour, 8 minutes, 13 secondsto set up environment variable first.
+1:08:191 hour, 8 minutes, 19 secondsSo I will go back to the env file and verify if it's any environment variable added. I don't think so. So basically in
+1:08:271 hour, 8 minutes, 27 secondsmy case it is uh if you go to this platform and o it added all the authentication connections u option. So
+1:08:351 hour, 8 minutes, 35 secondswe have the Twitter helper, we have the LinkedIn helper but for other it just created the placeholder. Obviously uh
+1:08:431 hour, 8 minutes, 43 secondswhenever you want to implement for the Instagram, Tik Tok, you just need to add that one by one which I'm going to tell
+1:08:501 hour, 8 minutes, 50 secondsyou at the end. But right now uh we are just going to set up a Twitter okay in this chapter. So if you go to this
+1:08:571 hour, 8 minutes, 57 secondsTwitter helper, you will find that you need to add a Twitter client ID and then uh the next public app URL. Okay. So I
+1:09:071 hour, 9 minutes, 7 secondswill go back to this env.lo and here I'm going to add this app URL.
+1:09:161 hour, 9 minutes, 16 secondsNow for the app URL make sure you are using this NG rock app URL. Okay. So that is
+1:09:241 hour, 9 minutes, 24 secondsvery important because that's what we are going to configure inside the uh Twitter developer accounts. After this
+1:09:311 hour, 9 minutes, 31 secondslet's go back. We need to set up a client ID inside your env. Now in order to get this client ID that's where all
+1:09:401 hour, 9 minutes, 40 secondsright um you can simply go to the Twitter uh or X developer platform. Then
+1:09:481 hour, 9 minutes, 48 secondsinside this you have to add this you have to set up this user authentication setting. So
+1:09:551 hour, 9 minutes, 55 secondslet's say setup uh you can give this a called read write and direct message as we are using a web app. So make sure to
+1:10:031 hour, 10 minutes, 3 secondsselect web app and here you need to provide a call back URL. So whichever URL you have your domain URL. So copy that as it is.
+1:10:141 hour, 10 minutes, 14 secondsLet me go back and paste it here. then we have to add a call back URL. So in
+1:10:201 hour, 10 minutes, 20 secondsour case, if I go back to this API, so go to this app and API. Here we have O. So let's say /ash O.
+1:10:341 hour, 10 minutes, 34 secondsOh, then the platform name. So obviously this is Twitter. So we'll say Twitter /
+1:10:421 hour, 10 minutes, 42 secondscall back. See it already have this API endpoint. So we say call back. Then we need to add website URL. Obviously we
+1:10:501 hour, 10 minutes, 50 secondsare in development. So I will use this ngrock development URL. And that's all.
+1:10:551 hour, 10 minutes, 55 secondsBut make sure whenever you stop ngrock from your terminal and restart it will create a new um URL again. So we have to
+1:11:031 hour, 11 minutes, 3 secondsupdate it that accordingly. Then you will get a client ID and client secret key which you can save it. So we have
+1:11:111 hour, 11 minutes, 11 secondsthe client ID and we also have client secret key which I'm going to copy and
+1:11:201 hour, 11 minutes, 20 secondsthen paste it here. Perfect. And then save it. Now once that is done anytime obviously you can access it whenever you
+1:11:281 hour, 11 minutes, 28 secondswant to generate again you can regenerate it new as well. Okay. Um so let's save it and let's test this out.
+1:11:361 hour, 11 minutes, 36 secondsUm, if something fails, obviously we need to check what's the issue. Now, if I click on connect, it's still saying
+1:11:441 hour, 11 minutes, 44 secondsthat something went wrong. Okay. And if you go over here, make sure to check all of this uh URL.
+1:11:531 hour, 11 minutes, 53 secondsOkay. So, I will just copy this URL. And sometimes it always good to verify inside your terminal. So right now if
+1:12:011 hour, 12 minutes, 1 secondyou see it's uh it's not error from our um what we call um Twitter. I don't think
+1:12:101 hour, 12 minutes, 10 secondsso but let's verify because it definitely we are getting error from the uh neon db because we did not updated
+1:12:171 hour, 12 minutes, 17 secondsour database. So basically what we can do um we can just update our database
+1:12:241 hour, 12 minutes, 24 secondsfirst. So we'll say npx drizzle studio sorry not drizzle kit and then simply click push. So it will update your
+1:12:331 hour, 12 minutes, 33 secondsdatabase. Right now it's saying either connection URL host are required. Okay.
+1:12:391 hour, 12 minutes, 39 secondsSo it this error it means it trying to get the database URL from
+1:12:461 hour, 12 minutes, 46 secondsenv file and not from the environment.local file. It happens. I don't know that's very weird error but
+1:12:541 hour, 12 minutes, 54 secondsnow right now I just pasted inside the env. So let's push all of these changes and if you see now it push it to a
+1:13:021 hour, 13 minutes, 2 secondsdatabase. In order to test this we can simply go to this npx drizzle kit and push command. Oh we
+1:13:111 hour, 13 minutes, 11 secondsalready pushed. Let's go studio command. Okay. So what it will do it will open your database in locally.
+1:13:201 hour, 13 minutes, 20 secondsOkay. So if I click on open on this URL you will see your database is now running on this side you will see all
+1:13:271 hour, 13 minutes, 27 secondsthe users media assets and all of this information as well. Now as we are running our database first time let's sign in again okay so that it will save
+1:13:351 hour, 13 minutes, 35 secondsthe user information. So I will sign in with my Gmail account
+1:13:441 hour, 13 minutes, 44 secondsand once I sign in you can go back and under the users you will see one user get added with the ID, email and all of
+1:13:531 hour, 13 minutes, 53 secondsthis information. Okay. So make sure that your database is running properly and user information getting saved and
+1:14:011 hour, 14 minutes, 1 secondall other table is also uh rendering inside your database. See? Okay. So that
+1:14:071 hour, 14 minutes, 7 secondsis very important. Um now let me try it out again. Connecting the Twitter.
+1:14:131 hour, 14 minutes, 13 secondsOkay. So we are we are getting same error. Now we can definitely go back to the terminal and you can check it out. Right now we
+1:14:221 hour, 14 minutes, 22 secondsare getting 307 error. That's where. So one mistake we did. So inside this app
+1:14:291 hour, 14 minutes, 29 secondssocial copilot and obviously you can change the URL by going to edit setting.
+1:14:341 hour, 14 minutes, 34 secondsThis URL has /appi slash/ twitter/callback. So that the URL was
+1:14:421 hour, 14 minutes, 42 secondsincorrect. So make sure to save it and then test this out. So let's click
+1:14:481 hour, 14 minutes, 48 secondsconnect. And now if you see we got an option like social copilot by tube gur.
+1:14:551 hour, 14 minutes, 55 secondsYou want to connect your x account. Do you want to authorize it? Right. And things this can do it. So it can post
+1:15:021 hour, 15 minutes, 2 secondsit, repost it and also stay connected to your account until reoke the access.
+1:15:071 hour, 15 minutes, 7 secondsOkay. So that's good. So let's give authorization and obviously uh ignore this because um the route need to be
+1:15:161 hour, 15 minutes, 16 secondssomething like this dashboard/ account and then it will jump onto that page.
+1:15:221 hour, 15 minutes, 22 secondsRight now obviously local 3000 might not work but if I go back to our URL let's
+1:15:311 hour, 15 minutes, 31 secondsrefresh it and now you will see our account is now connected. Perfect.
+1:15:361 hour, 15 minutes, 36 secondsRight. So obviously this is a proper original account. It might mock Twitter because there is some placeholder it's
+1:15:441 hour, 15 minutes, 44 secondssaving in the database. But if I refresh our DB you will see the account connection. So here we have social
+1:15:511 hour, 15 minutes, 51 secondsaccounts. The account name showing as a mock account. Okay. But maybe we need to update this. Let's search this account
+1:16:001 hour, 16 minutesname somewhere. So if you see it's using a mocked account information somehow. So
+1:16:071 hour, 16 minutes, 7 secondswe need to fix that. But other than that I think everything look good to me. And uh it obviously generated the access token and everything.
+1:16:181 hour, 16 minutes, 18 secondsSo we can just tell to our AI agent that replace that with the actual data. So here we'll say replace
+1:16:261 hour, 16 minutes, 26 secondsthis with actual uh information coming from
+1:16:351 hour, 16 minutes, 35 secondsTwitter API. Also make sure to use
+1:16:431 hour, 16 minutes, 43 secondssocial media profile image to display as author. Okay. Another
+1:16:521 hour, 16 minutes, 52 secondsimportant thing u you need to add is uh what when it successfully re uh connected right it will it should
+1:17:011 hour, 17 minutes, 1 secondnavigate to the proper URL after connect after
+1:17:081 hour, 17 minutes, 8 secondsTwitter success connection navigate to /dashboard/
+1:17:171 hour, 17 minutes, 17 secondsaccount page and then hit Enter. Now obviously um when it connect to your
+1:17:251 hour, 17 minutes, 25 secondsTwitter it's just uh saving as a mock data but make sure it will now it will save the real data. That's what we uh
+1:17:331 hour, 17 minutes, 33 secondsinformed to our AI agent and is not to save the mock one and now save it real one. Okay but um if you see for the
+1:17:421 hour, 17 minutes, 42 secondsLinkedIn as well it did the same thing but it will make sure going forward it will use a real data. And now after
+1:17:501 hour, 17 minutes, 50 secondsupdating you will see it added client ID, client secret key. So make sure you will rename this properly with the
+1:17:581 hour, 17 minutes, 58 secondsclient secret key. I don't need to maintain this env.local anymore. So I will just delete this file otherwise it
+1:18:041 hour, 18 minutes, 4 secondswill get confused. Um after this let me go back to this call back.
+1:18:121 hour, 18 minutes, 12 secondsLet me I think I missed somewhere.
+1:18:191 hour, 18 minutes, 19 secondsAnd uh we have the secret key, we have this app URL. I think we are pretty much in good position.
+1:18:281 hour, 18 minutes, 28 secondsLet's save it and let's test this out again. So let me go back to our app now.
+1:18:371 hour, 18 minutes, 37 secondsAnd under the accounts, let me refresh it. Click connect.
+1:18:461 hour, 18 minutes, 46 secondsNow it will navigate to a Twitter. Let's say authorize app and it's saying token exchange failed
+1:18:541 hour, 18 minutes, 54 secondsright. So it means the token is not correctly generated.
+1:18:591 hour, 18 minutes, 59 secondsSo if I go back it's generated I mean it might generate it but the database has some issue. So I will just stop this
+1:19:061 hour, 19 minutes, 6 secondsdiesel studio and I will make sure it will pass the push command mean it means it will update our DB. After that
+1:19:161 hour, 19 minutes, 16 secondslet's try it again. So I think that's the only issue we have. I will again try it out
+1:19:241 hour, 19 minutes, 24 secondsand let's authorize app again. So in this case if you see it get success.
+1:19:291 hour, 19 minutes, 29 secondsOkay. uh it's not navigating to the correct URL because the domain is our is do we are using different domain but you
+1:19:371 hour, 19 minutes, 37 secondscan verify by going to the social accounts over here you will see the account name which is my current account I connected we have the access token
+1:19:451 hour, 19 minutes, 45 secondsrefresh token everything is now perfect okay now I will just go back over here let's
+1:19:531 hour, 19 minutes, 53 secondsrefresh this page and then it's still showing this old one let me remove this old record because it's trying to fetch
+1:20:011 hour, 20 minutes, 1 secondthe old one only. Let me refresh it again. And now you'll see my account is connected to a Twitter. Perfect. So this
+1:20:101 hour, 20 minutes, 10 secondsis the just one social account that we just configured. But you have to configure each of them one by one so
+1:20:171 hour, 20 minutes, 17 secondsthat you can schedule the auto post, you can schedule the uh auto reply or comment messages and many more features
+1:20:261 hour, 20 minutes, 26 secondsyou can implement it. Perfect. Right. So if you have any question any doubt until this point let me know in the comment section. Now make sure go to the tracer
+1:20:341 hour, 20 minutes, 34 secondsand I will open this board inside that uh for this social account phase two the
+1:20:411 hour, 20 minutes, 41 secondsacceptance criteria is that it's showing all the nine platform that's correct. So if you see it's showing all this
+1:20:471 hour, 20 minutes, 47 secondsplatform then by clicking or by connecting on the Twitter it initiate the o flow then it's showing it as a
+1:20:561 hour, 20 minutes, 56 secondsconnected. So obviously once we have connected it's showing it as a connected as well. Then on click of disconnected
+1:21:041 hour, 21 minutes, 4 secondsobviously it will get disconnect. I don't want to disconnect right now. And then uh expired token show a warning
+1:21:121 hour, 21 minutes, 12 secondsbatch with a reconnected CTA. So this is very important. Um right now it might generate it for 30 days but
+1:21:201 hour, 21 minutes, 20 secondsafter before just before 30 days uh it will show you the warning that you need to reconnect your account again. So that's also implemented and it mention
+1:21:291 hour, 21 minutes, 29 secondsinside this uh ticket as well. Okay. So I hope you understand this how easily we
+1:21:361 hour, 21 minutes, 36 secondsimplemented no uh extra um efforts this tracer which already given all the step which um our AI need to execute it. Now
+1:21:461 hour, 21 minutes, 46 secondsI will mark this as a completed one and then next we'll move to this compose and schedule post option.

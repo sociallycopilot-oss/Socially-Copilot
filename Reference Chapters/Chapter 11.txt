@@ -1,0 +1,31 @@
+Chapter 11: Image Media Transformation
+1:53:571 hour, 53 minutes, 57 secondsit from our app and for that one we need to um use an image kit because once you
+1:54:041 hour, 54 minutes, 4 secondsupload any image on image kit uh it will be very easy to add a transformation directly through the image. For example,
+1:54:131 hour, 54 minutes, 13 secondsif you want to edit any image or you want to uh optimize any image to a different
+1:54:201 hour, 54 minutes, 20 secondsformat, you can directly do it. If you want to resize, crop or transform, you can just provide inside the URL and then it will automatically update your image.
+1:54:301 hour, 54 minutes, 30 secondsPretty cool, right? Same with the video as well. So, they have proper documentation how it actually works. So for example once you have the image URL
+1:54:391 hour, 54 minutes, 39 secondsin order to add a transformation just provide a tr and the value whether you want to change width height and the
+1:54:461 hour, 54 minutes, 46 secondsimage path. Obviously this is just a one example but there are multiple other option and different option you will
+1:54:551 hour, 54 minutes, 55 secondsfind it under this documentation. You can add even some option like removing background or adding an element. So you
+1:55:051 hour, 55 minutes, 5 secondscan just go ahead from the documentation and you will find all the details under that. So I'm going to copy this document
+1:55:131 hour, 55 minutes, 13 secondsand we'll go back to Google anti-gravity AI agent and inside that I'm going to add. So we're going to simply say
+1:55:211 hour, 55 minutes, 21 secondsin compose page when user upload any media
+1:55:301 hour, 55 minutes, 30 secondsthen give option to edit that uploaded
+1:55:391 hour, 55 minutes, 39 secondsimage on click edit open dialogue and add
+1:55:461 hour, 55 minutes, 46 secondsimage kit AI. Okay. Transformation feature refer doc. Okay.
+1:55:581 hour, 55 minutes, 58 secondsAdd proper transformation features. Here we say add
+1:56:061 hour, 56 minutes, 6 secondstransformation option and on user select apply to that media
+1:56:191 hour, 56 minutes, 19 secondsdirectly or here we can apply to that media okay so I think that's all we need and simply send it now automatically AI
+1:56:281 hour, 56 minutes, 28 secondswill walk through this compost page because we updated this UI uh from the claw as you as I mentioned
+1:56:351 hour, 56 minutes, 35 secondsearlier right and then once it verify the code and all then it will start implementing it now we'll wait for the
+1:56:431 hour, 56 minutes, 43 secondsimplementation so once it is implemented let's test this out so we'll go back over here uh I
+1:56:521 hour, 56 minutes, 52 secondsalready uploaded this image and then you will find this icon right which is an AI
+1:56:591 hour, 56 minutes, 59 secondsimage edit option it will open and open editor and on the left side you will see all the available tools. Obviously you
+1:57:061 hour, 57 minutes, 6 secondscan add more from the image kit but I added few of them which is quite popular. On the right hand side you will
+1:57:131 hour, 57 minutes, 13 secondssee um our original image. If you want to remove background just click on it and boom if you see the background of
+1:57:191 hour, 57 minutes, 19 secondsthe image is removed. If you want to um retouch it right with a high scale you can also do that. Or even if you want to upscale it you can upscale that as well.
+1:57:291 hour, 57 minutes, 29 secondsPretty cool right? Once you are happy with your changes, you can simply say apply and save. And then that changes is
+1:57:361 hour, 57 minutes, 36 secondsnow applied to this image. Okay. But again, if on the top of it you want to apply anything else like remove background or something like that, you
+1:57:441 hour, 57 minutes, 44 secondscan even do that. Okay. But for now, I will keep uh the existing one. And that's all about this image kit AI
+1:57:511 hour, 57 minutes, 51 secondstransformation which and in any application you can simply apply it uh and you don't need to add any HDK any
+1:57:581 hour, 57 minutes, 58 secondscomplicated logic uh it will simply uh use your image kit URL to apply the transformation.

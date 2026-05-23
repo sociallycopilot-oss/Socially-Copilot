@@ -1,0 +1,83 @@
+Chapter 12: Auto Reply to Comments
+1:58:081 hour, 58 minutes, 8 secondsNow let's jump on to the phase six.
+1:58:111 hour, 58 minutes, 11 secondsInside this phase six, we are going to use an AI auto reply. Obviously, uh
+1:58:181 hour, 58 minutes, 18 secondsreplace this bool MQ to the ingest and wherever you find bool MQ. So I'm
+1:58:251 hour, 58 minutes, 25 secondsjust going to replace that because we are using an ingest and not B MQ for the worker. So here we'll say
+1:58:341 hour, 58 minutes, 34 secondsinest worker comment monitor and which will check if that particular comment matches then it will auto reply uh uh
+1:58:431 hour, 58 minutes, 43 secondssend an auto reply to that particular comment. Okay I think these are all of these uh requirements and if you see
+1:58:501 hour, 58 minutes, 50 secondsthis acceptance criteria it's saying the free user see upgraded prompt premium user can create rules rule from validator at least one keyword if trigger is equal to keyword match. Okay.
+1:59:021 hour, 59 minutes, 2 secondsRule list show all the rule with the correct status indicator. Toggle enable disable update rule in DB immediately and there are other uh acceptance
+1:59:101 hour, 59 minutes, 10 secondscriteria which you can find it here and whenever you think everything is completed you can simply update it. Okay, I think for now we are
+1:59:181 hour, 59 minutes, 18 secondsgood on this part. Make sure you will copy this acceptance criteria then go to
+1:59:251 hour, 59 minutes, 25 secondsthe AI agent and then simply paste it here and then it will start executing
+1:59:321 hour, 59 minutes, 32 secondsalso. Uh it's not u every time that our AI will generate a beautiful UI. Okay.
+1:59:381 hour, 59 minutes, 38 secondsSo in that case make sure the functionality is working and then as I say you can simply copy the generated UI
+1:59:461 hour, 59 minutes, 46 secondscode and then paste it to the cloud because cloud give you the best UI and that's that's how I sometimes update my
+1:59:531 hour, 59 minutes, 53 secondsUI as well. Another thing you can do it that you can use a cloud at very start just to update your skill.md file okay
+2:00:022 hours, 2 secondsor or theme file inside your project so that every time whenever AI want to refer it a can refer directly from your
+2:00:112 hours, 11 secondsum file instead of copy pasting this technique okay but at the initial we totally forgot to add uh the skill.md
+2:00:202 hours, 20 secondsfile for our AI agent so that's the reason we are updating it u manually So now we'll wait and if you see AI
+2:00:282 hours, 28 secondsagent generated this implementation plan as well um I will proceed with this one.
+2:00:342 hours, 34 secondsOkay and if required we can change it later on. So if you see it's implemented
+2:00:402 hours, 40 secondsand if I go back to our app under this auto reply so right now it's saying that
+2:00:472 hours, 47 secondsthis is a premium feature you cannot access it right and check pricing feature is not uh yet implemented but
+2:00:552 hours, 55 secondsfor the testing purpose we'll go back to the database make sure uh in your DB you have this subscription table added
+2:01:042 hours, 1 minute, 4 secondsinside that simply add a user ID so let's copy the user ID first.
+2:01:102 hours, 1 minute, 10 secondsSo this is the user ID. I'm going to copy. I will say here you can add any UU ID. Okay. So I'm
+2:01:192 hours, 1 minute, 19 secondsgoing to put some random UU ID. The plan we can say let's say pro and here we'll
+2:01:272 hours, 1 minute, 27 secondssay active status.
+2:01:312 hours, 1 minute, 31 secondsAnd for now we'll keep everything as it is. Okay. So over here it's saying that uh invalid input syntax for UU ID. Okay.
+2:01:392 hours, 1 minute, 39 secondsSo here we need to change. Let me copy something else because there we need to add some unique identifier.
+2:01:492 hours, 1 minute, 49 secondsSo let me open the subscription in new tab.
+2:01:582 hours, 1 minute, 58 secondsBasically let's go to the user and then copy the user ID first.
+2:02:052 hours, 2 minutes, 5 secondsSo inside the subscription add record let's add a user ID for UU
+2:02:122 hours, 2 minutes, 12 secondsID. Okay. So I will copy the user ID from other table just for
+2:02:182 hours, 2 minutes, 18 secondsthe data purpose. Let's add some plan status as active
+2:02:272 hours, 2 minutes, 27 secondsand let's try to save it. And if you see it's get save here. uh I will put the plan as a pro okay because that's what
+2:02:342 hours, 2 minutes, 34 secondsit is mentioned inside the code it is checking whether user has a pro plan or not and based on that it will enable now
+2:02:432 hours, 2 minutes, 43 secondsif I refresh it right now we are getting error so it look like we don't have updated DB so we need to push the new
+2:02:512 hours, 2 minutes, 51 secondsschema changes for our inside our uh database so let's stop this over here
+2:02:582 hours, 2 minutes, 58 secondsfirst and then push these changes
+2:03:052 hours, 3 minutes, 5 secondsand once you push we'll run the studio and then refresh your app and now if you
+2:03:132 hours, 3 minutes, 13 secondssee AI at a reply is now enabled. Now here you can create a different different rule. So if I click on create rule, you can select the account. You
+2:03:212 hours, 3 minutes, 21 secondscan add a trigger type whether it's a keyword match or what and then you can pass the keyword. Let's say if user type
+2:03:302 hours, 3 minutes, 30 secondstube guru g right or any other keyword you can add multiple one then you can
+2:03:352 hours, 3 minutes, 35 secondsadd some reply. Um here you can say here is link and then simply you can add any
+2:03:442 hours, 3 minutes, 44 secondslink let's say to guru gi.com and then save this rule.
+2:03:512 hours, 3 minutes, 51 secondsOkay. Now on your account whenever user type tube guru g it will auto reply it and it will send that detail. You you also have option to edit anytime. Okay.
+2:04:032 hours, 4 minutes, 3 secondsIt's totally up to you how you want to handle it. Also it has a feature that AI will handle it. So if you see you can
+2:04:102 hours, 4 minutes, 10 secondsenable this feature and once you enable then AI will properly reply based on
+2:04:172 hours, 4 minutes, 17 secondsuser comment. Okay. And inside this walk through make sure you uh you can verify what are the changes they added. So
+2:04:262 hours, 4 minutes, 26 secondsinside the dash not dashboard UI but he had updated this auto reply and then update rule toggle status edit and
+2:04:352 hours, 4 minutes, 35 secondsremove rules. I think we are good um for now. So we can test this out also you have to make sure uh inside this inest
+2:04:442 hours, 4 minutes, 44 secondsyou will see a new function called comment monitor. Okay. So basically what it will do it will execute every 15
+2:04:522 hours, 4 minutes, 52 secondsminutes. Okay. So next run in 4 minutes it will execute it and then it will check if if anyone is commented with
+2:05:012 hours, 5 minutes, 1 secondthat particular keyword. Okay. And that's how it will execute. We don't want to execute every seconds. Okay. So
+2:05:072 hours, 5 minutes, 7 secondsit will execute every 15 minutes. Now currently if I go back go to this ingest
+2:05:142 hours, 5 minutes, 14 secondsworkers and command monitor make sure that logic implemented. if it is not implemented. So in my case it's not
+2:05:222 hours, 5 minutes, 22 secondsimplemented and it's saying um it's just using a mock data for now. Okay. So make sure it will execute it properly. Uh it
+2:05:302 hours, 5 minutes, 30 secondsadded this fetch platform comment. So if I go to this fetch platform comment if you see it just mock data right. So you
+2:05:402 hours, 5 minutes, 40 secondscan add a comment. So I will start with a new session here. Say inside
+2:05:472 hours, 5 minutes, 47 secondsworker for comment monitor implement
+2:05:542 hours, 5 minutes, 54 secondsactual a logic to reply to user comment on Twitter platform.
+2:06:062 hours, 6 minutes, 6 secondsOkay. No mock data. So currently we are just using a Twitter. That's the reason
+2:06:132 hours, 6 minutes, 13 secondswe are uh implement for the Twitter only but if you implemented for the Instagram or anything you can just let AI agent
+2:06:212 hours, 6 minutes, 21 secondsknow. So let's hit enter and now we'll wait for this implementation. So at every step make sure you are testing it
+2:06:292 hours, 6 minutes, 29 secondsproperly because AI agent is building our platform right and it's our responsibility to test it properly. So up till this point obviously you can
+2:06:372 hours, 6 minutes, 37 secondsable to add all these um auto reply things but it is important for you to um
+2:06:472 hours, 6 minutes, 47 secondstest it properly. Okay. And the implementation guys it's completed. Now I just run this. Okay. So over here if
+2:06:562 hours, 6 minutes, 56 secondsyou see it's run and it's fetch all the comments. Right. Now if you see um it fetches all the comments. So in this
+2:07:032 hours, 7 minutes, 3 secondscase it fetch three times and as soon as the tube guru's matches here we it will
+2:07:112 hours, 7 minutes, 11 secondsreply to your comment se. So I just added this tube guru gi and then it sent the link as well. Pretty nice, right? So that's how this auto command will work.
+2:07:222 hours, 7 minutes, 22 secondsObviously for a different platform you have to implement a different way. You can just tell AI to implement it. I'm going to tell you a few more social
+2:07:312 hours, 7 minutes, 31 secondsmedia platform to connect with our uh application at the end of this course.
+2:07:352 hours, 7 minutes, 35 secondsSo make sure to watch it. um like u the video and press notification bell icon
+2:07:412 hours, 7 minutes, 41 secondsso that you will not miss any update. So I think uh that's all about this comment
+2:07:482 hours, 7 minutes, 48 secondsthings. Okay. Now what I did another thing to update my UI simply went to the
+2:07:552 hours, 7 minutes, 55 secondsauto reply page. I copy this code and then I paste it to the clot. Now clot generated this beautiful u updated code
+2:08:032 hours, 8 minutes, 3 secondsfor me. I will just copy that and then I will going to replace this.
+2:08:082 hours, 8 minutes, 8 secondsAnd now if I go back, let me refresh this screen.
+2:08:122 hours, 8 minutes, 12 secondsSo right now I'm getting error rule form. So let me fix that.
+2:08:192 hours, 8 minutes, 19 secondsSo if I remove it, obviously it will ask me to import again. Now I will import it back
+2:08:282 hours, 8 minutes, 28 secondsand then you will see the nice result as well. Perfect.
+2:08:342 hours, 8 minutes, 34 secondsSo if you have any question, any doubt until this point, let me know in the comment section.

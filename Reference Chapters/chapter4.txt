@@ -1,0 +1,15 @@
+hapter 4: Dashboard Layout Update
+53:1853 minutes, 18 secondsNow before moving to the phase two there are couple of things that we are going to update on this dashboard. The very
+53:2553 minutes, 25 secondsfirst that uh after this logo I want to add a button to create a new post and then we also want a light theme.
+53:3353 minutes, 33 secondsCurrently this dashboard is in dark theme. So we want to add an option to switch between light and dark theme.
+53:4053 minutes, 40 secondsOkay. So these two uh things we are going to add. Um there are two option either you can add on your own or you
+53:4753 minutes, 47 secondscan tell to a AI agent to update it. So inside this I will just say inside dashboard
+53:5553 minutes, 55 secondssidebar below logo add button for add new post.
+54:0554 minutes, 5 secondsOkay. And also add light theme and option to switch
+54:1454 minutes, 14 secondsbetween light and dark theme.
+54:2254 minutes, 22 secondsAdd this add this option on header and then simply send it. Now it will add
+54:3154 minutes, 31 secondsthese two features. But if you want to update on your own, you can simply go to the dashboard and inside the dashboard, you can go to the page.tsx.
+54:4254 minutes, 42 secondsInside the page.tsx uh search for the sidebar. Okay. So maybe inside the layout, you will find
+54:5054 minutes, 50 secondsthis sidebar component uh which is inside the component layout and then just after the social copilot, you can
+54:5854 minutes, 58 secondsadd this option. As simple as that. And here is the implementation is completed.
+55:0555 minutes, 5 secondsNow if I go back you will see now we have this add new post button and we also have option to switch between light and dark theme. Perfect.

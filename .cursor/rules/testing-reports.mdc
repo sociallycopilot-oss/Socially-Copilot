@@ -1,0 +1,44 @@
+---
+description: Completion report format — required after every chapter implementation
+alwaysApply: true
+---
+
+# Completion Reports
+
+After implementing any chapter, produce a **completion report** in this exact format:
+
+```
+## Chapter [X] Completion Report
+
+### Files changed
+- [list every file created or modified, with a one-line description]
+
+### Dependencies added
+- [list any new npm packages installed, or "None"]
+
+### Database changes
+- [list any new tables or columns, or "None"]
+- [reminder: user must run `npm run db:push` if schema changed]
+
+### Environment variables
+- [list any new env vars needed, or "None already covered"]
+
+### Lint result
+- `npm run lint` → [PASS / FAIL with error count]
+
+### Build result
+- `npm run build` → [PASS / FAIL with error summary]
+
+### Acceptance criteria
+- [x] [checked items from the chapter doc]
+- [ ] [unchecked items that need manual testing by user]
+
+### Issues found
+- [any problems, warnings, or things the user needs to do manually]
+- [or "None — chapter complete"]
+
+### Ready for next chapter?
+- [YES / NO — if no, explain what needs to be resolved first]
+```
+
+**This report is mandatory.** Do not skip it. Do not summarize it. Produce the full format every time.

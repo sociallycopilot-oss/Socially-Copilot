@@ -1,0 +1,232 @@
+You are helping me start a new Social Copilot SaaS dashboard project.
+
+Important:
+- This first task is ONLY for project setup and the initial dashboard/layout shell.
+- Do NOT build real social integrations, Gemini AI, database logic, billing logic, scheduling jobs, or API automation yet.
+- Create the clean foundation so we can connect functionality later in separate phases.
+- Do not create duplicate or redundant files/components/styles.
+- First inspect the project structure after setup, then reuse the cleanest structure possible.
+- Keep the implementation surgical, modern, organized, and easy to expand.
+
+Project goal:
+We are building a Social Copilot dashboard similar to the reference screenshot and Chapter 1 of the video script. The app will eventually let users:
+- View dashboard analytics for posts.
+- Create new posts.
+- Select social platforms.
+- Generate captions with AI later.
+- Preview posts by platform later.
+- Schedule posts later.
+- View a calendar later.
+- Manage auto-reply rules later.
+- Connect social accounts later.
+- Manage billing later.
+- Manage profile/settings later.
+
+For now, build the layout and placeholder screens only.
+
+Tech setup:
+Use the latest stable Next.js setup using the official recommended defaults:
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- ESLint
+- Turbopack
+- `src/` directory if available/recommended
+- import alias `@/*`
+- Use ShadCN UI if it is appropriate for clean cards/buttons/sidebar structure.
+- Use lucide-react icons for the sidebar and UI icons.
+- Use a clean modern font, preferably Outfit or Inter.
+
+Step 1 — Project setup:
+If this is a brand-new project, create it using the latest stable create-next-app workflow:
+- Use TypeScript
+- Use Tailwind
+- Use App Router
+- Use ESLint
+- Use the `src` directory
+- Use import alias `@/*`
+
+After setup, install only the UI dependencies needed for this first dashboard shell:
+- shadcn/ui setup if not already present
+- lucide-react
+- any minimal utility packages required by shadcn
+
+Do not add Clerk, Neon, Drizzle, Gemini, ImageKit, BullMQ, Stripe, or social platform SDKs in this first pass.
+
+Step 2 — Create the main layout:
+Create a polished dashboard layout inspired by the screenshot.
+
+Layout requirements:
+- Left sidebar, fixed on desktop.
+- Top header area.
+- Main content panel.
+- Light theme by default.
+- Very clean SaaS dashboard look.
+- Soft white background with subtle gray/neutral surface colors.
+- Purple/violet primary accent similar to the screenshot.
+- Rounded cards.
+- Premium spacing.
+- No clutter.
+- Responsive layout for desktop and mobile.
+
+Sidebar:
+Brand/title:
+- “Social Copilot”
+
+Primary action:
+- Purple button: “+ Add New Post”
+
+Navigation items:
+- Dashboard
+- Calendar
+- Auto-Reply
+- Accounts
+- Billing
+- Settings
+
+Bottom account area:
+- Small circular avatar/initial
+- Text: “Manage Account”
+
+Use icons for each nav item. The active route should be highlighted with a soft purple background and purple text.
+
+Header:
+- Page title on left, such as “Overview”
+- Right side actions:
+  - “+ New Post” button
+  - small theme/icon placeholder
+  - notification bell placeholder
+
+Step 3 — Routes/pages:
+Create these routes as real pages, even if most are placeholders for now:
+
+- `/dashboard`
+- `/dashboard/calendar`
+- `/dashboard/auto-reply`
+- `/dashboard/accounts`
+- `/dashboard/billing`
+- `/dashboard/settings`
+- `/dashboard/new-post`
+
+Use a shared dashboard layout for all dashboard routes.
+
+Step 4 — Dashboard overview page:
+Build the `/dashboard` page to visually match the screenshot at a high level.
+
+Content:
+- Title: “Analytics”
+- Subtitle: “Track your content performance across all platforms.”
+- Small status line: “Updated 08:50 AM”
+- Refresh button placeholder
+- Date range pill placeholder: “Feb 26, 2026 - Mar 28, 2026”
+
+Overview cards:
+- Total Posts: 10
+- Published: 8
+- Scheduled: 0
+- Failed: 1
+
+Each card should have:
+- Label
+- Big number
+- Small helper text
+- Small icon on the right
+
+Below cards:
+Create a large chart placeholder card:
+- Title: “Engagement Over Time”
+- Subtitle: “Daily published posts over the last 30 days”
+- Use a clean placeholder chart area for now. Do not add a chart library yet unless absolutely necessary.
+- A simple CSS-based placeholder grid/line is fine.
+
+Step 5 — Placeholder pages:
+For each route, create a clean placeholder page with the right title and short explanation:
+
+Calendar:
+- “Content Calendar”
+- “Schedule, review, and organize upcoming posts.”
+- Placeholder for monthly/weekly/daily views.
+
+Auto-Reply:
+- “Auto-Reply Rules”
+- “Create keyword-based and AI-assisted replies.”
+- Placeholder cards for keyword match and any-comment trigger.
+
+Accounts:
+- “Connected Accounts”
+- “Connect and manage social platforms.”
+- Placeholder platform cards: X/Twitter, Instagram, YouTube, TikTok, Facebook.
+
+Billing:
+- “Billing”
+- “Manage your plan, limits, invoices, and payment history.”
+- Placeholder plan cards: Free and Premium.
+
+Settings:
+- “Settings”
+- “Manage profile, notifications, and preferences.”
+- Placeholder sections for Profile, Notifications, Preferences.
+
+New Post:
+- “Create New Post”
+- “Draft, preview, and schedule content across platforms.”
+- Placeholder structure:
+  - platform selector area
+  - caption/text area
+  - media upload placeholder
+  - right-side post preview card
+  - buttons: Save Draft, Schedule Post, Publish Now
+- No real post saving yet.
+
+Step 6 — Component structure:
+Create reusable components where it makes sense, but do not over-engineer.
+
+Suggested structure:
+- `src/app/dashboard/layout.tsx`
+- `src/app/dashboard/page.tsx`
+- `src/app/dashboard/calendar/page.tsx`
+- `src/app/dashboard/auto-reply/page.tsx`
+- `src/app/dashboard/accounts/page.tsx`
+- `src/app/dashboard/billing/page.tsx`
+- `src/app/dashboard/settings/page.tsx`
+- `src/app/dashboard/new-post/page.tsx`
+- `src/components/dashboard/DashboardShell.tsx`
+- `src/components/dashboard/DashboardSidebar.tsx`
+- `src/components/dashboard/DashboardHeader.tsx`
+- `src/components/dashboard/StatCard.tsx`
+- `src/components/dashboard/PlaceholderCard.tsx`
+
+Only create these if they fit the existing project structure. If the project already has a different clean structure, reuse it.
+
+Step 7 — Design quality:
+Make it look premium and clean:
+- No cramped spacing.
+- No oversized elements.
+- No messy shadows.
+- No dark dashboard by default.
+- Use soft borders and rounded corners.
+- Keep typography clean.
+- Match the general visual direction of the screenshot, but do not copy pixel-for-pixel.
+- Make mobile responsive with a usable collapsed/stacked layout.
+
+Step 8 — Testing and verification:
+After implementation:
+- Run lint.
+- Run build if available.
+- Run the dev server and verify the routes load.
+- Check `/dashboard` visually.
+- Check all sidebar navigation links.
+- Confirm no duplicate components/styles were created unnecessarily.
+- Confirm no real backend/social/AI/billing dependencies were added yet.
+- Report exactly what files were created/changed and any issues found.
+
+Acceptance criteria:
+- Latest stable Next.js project is set up cleanly.
+- Dashboard shell exists and looks like a modern Social Copilot SaaS dashboard.
+- Sidebar/header/navigation are working.
+- All placeholder routes exist.
+- `/dashboard` contains analytics cards and chart placeholder.
+- `/dashboard/new-post` contains the future post creation shell.
+- No real functionality is wired yet.
+- No duplicate or dead code.
+- Project builds or clearly reports any build/lint issue.

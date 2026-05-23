@@ -1,0 +1,24 @@
+Chapter 16: App Overview
+2:28:522 hours, 28 minutes, 52 secondsSo we pretty much finished developing our application. So let's walk through each of the functionality before
+2:28:592 hours, 28 minutes, 59 secondsimplementing the further features in this app. So once you log into the dashboard here we have option to add a
+2:29:072 hours, 29 minutes, 7 secondsnew task and we also have dashboard which will show how many post you published, how many are scheduled with this beautiful uh graph, the bar graph
+2:29:162 hours, 29 minutes, 16 secondsand the recent post. Then we have the calendar section where you will see the all the post scheduled for that
+2:29:242 hours, 29 minutes, 24 secondsparticular day. Also we have the all post section where you can see all the post which is scheduled published and we
+2:29:322 hours, 29 minutes, 32 secondsadded this all the um category wise as well. Next we have auto reply which will help us to reply to any command based on
+2:29:422 hours, 29 minutes, 42 secondsuh the keywords or anyone based on the at command using an AI model. Then we have account section where you can
+2:29:492 hours, 29 minutes, 49 secondsconnect to a social media accounts. Now I'm going to tell you few more uh way to connect this account like let's say if
+2:29:572 hours, 29 minutes, 57 secondsyou want to connect YouTube or Tik Tok I'm going to show you how to do that.
+2:30:012 hours, 30 minutes, 1 secondThen we have billing section where you can add a billing and subscription pricing model uh using a clerk billing and you can manage all the features and
+2:30:102 hours, 30 minutes, 10 secondsrestrict the feature from for the free users. Then we have setting tab to manage some of the um preferences uh notifications directly from the setting
+2:30:192 hours, 30 minutes, 19 secondstab. We also uh learned that once the design is implemented how you can improve your UIUX with the help of
+2:30:272 hours, 30 minutes, 27 secondscloud. Obviously there are multiple way but uh you can just copy paste it to the cloud and cloud will automatically update your design. Also the most
+2:30:362 hours, 30 minutes, 36 secondsimportant feature which is add new post where you can select the platform and then simply add your own post. You can
+2:30:432 hours, 30 minutes, 43 secondseven generate with an AI. We also learned how we can upload the image and how we can transform that image using AI
+2:30:522 hours, 30 minutes, 52 secondsimage kit and you can even schedule the post at any time we want. Obviously everything is uh handling on the inest
+2:31:012 hours, 31 minutes, 1 secondside. Obviously this is a different thing u but inest will automatically handle all your request. Okay. So all of
+2:31:082 hours, 31 minutes, 8 secondsthis functionality we added in stepby-step way and tracer is helpful at each step because he divided our
+2:31:162 hours, 31 minutes, 16 secondscomplete project into a smart tickets which can uh easily implementable. So now uh obviously we already connected
+2:31:262 hours, 31 minutes, 26 secondsthe Twitter and I already show you how to connect with the Twitter social platform but you can connect whichever platform you want and in the next
+2:31:332 hours, 31 minutes, 33 secondschapter I'm going to show you few more social media accounts connection how to implement it but if you want to know each of the platform which you see on
+2:31:422 hours, 31 minutes, 42 secondsthe screen and you want to learn how to connect it please comment down in the comment section guys okay if you comment
+2:31:492 hours, 31 minutes, 49 secondsit and if you give me 1,000 like for this video then only I will make a video uh for all the social media connection.

@@ -1,0 +1,56 @@
+hapter 5: Landing Screen
+55:1855 minutes, 18 secondsNow let's jump onto phase two. So I will go to the tracer. We'll open up board.
+55:2455 minutes, 24 secondsWe already implemented uh the phase one which has the all the dependency and all. Now inside the phase two we need to
+55:3255 minutes, 32 secondscreate a landing screen. So under the ticket section you can go to the landing page and over here you will see um all
+55:4055 minutes, 40 secondsthe requirements. Okay. Now obviously generating a dark background and um then
+55:4655 minutes, 46 secondsit has the hero section the feature section pricing section and many others.
+55:5255 minutes, 52 secondsSo you if you want to make any update you can just simply make that update as well. Over here I'm going to add an
+55:5855 minutes, 58 secondsanother thing also add light theme option and
+56:0556 minutes, 5 secondsalso add light theme here we say and add option in header to switch between light
+56:1556 minutes, 15 secondsand dark theme default to light theme. Okay. So it's totally up to you if you want to update
+56:2456 minutes, 24 secondsanything. Once you are happy with the all uh the complete overview and the requirements you can simply copy this
+56:3156 minutes, 31 secondsand if you see it also have the acceptance criteria which is quite helpful in order to test each section.
+56:3856 minutes, 38 secondsNow once you copy that we'll go back to our Google's anti-gravity AI agent we'll
+56:4656 minutes, 46 secondscreate a new conversation and simply paste it and then send. Now simply wait for the implementation and once it is
+56:5456 minutes, 54 secondsimplemented we'll test all of this acceptance criteria. Now remember this is just a landing screen okay obviously
+57:0057 minutesit's not any functional uh page. So it will generate the landing screen based on our application. And if you see once
+57:1057 minutes, 10 secondsit is implemented you can go ahead and check it out. And if you uh see we have this beautiful landing screen with a header the hero section. Obviously you
+57:1857 minutes, 18 secondscan update this hero section if you think it's very uh simple. Also uh the supported platform section where we have the feature section. What are the
+57:2757 minutes, 27 secondsdifferent feature we have inside this app? the pricing and the footer section as well. So overall it's simple clean
+57:3557 minutes, 35 secondsbut if you want to update anything you can simply update also we have this uh switch button to switch between light
+57:4357 minutes, 43 secondsand dark mode and on click sign in obviously it will sign in. Okay so uh I think once user is already sign in you
+57:5257 minutes, 52 secondscan just change this to a dashboard. So in order to update it you can simply go back to the landing page.tsx and here we
+58:0158 minutes, 1 secondhave hero component inside the hero component not hero but we'll go to the nav bar because we want to update this
+58:0858 minutes, 8 secondssign in and get started button. Now instead of telling these small things to the AI you can update on your own. Now
+58:1658 minutes, 16 secondsin order to verify whether user is already login or not you have few options. Okay, the one of the option is
+58:2458 minutes, 24 secondsis simply add a curly braces here. We'll say is equal to use user and then
+58:3258 minutes, 32 secondsso I think the theme changed. Let me update this VS code themes. Sometimes I
+58:4058 minutes, 40 secondsclick button. I don't I totally forgot which one I click. So I will select this.
+58:4858 minutes, 48 secondsH not this one.
+58:5058 minutes, 50 secondsYeah, the default one and inside this here we will say is sign in. Okay, so
+58:5758 minutes, 57 secondsfrom this is the use user hook. Okay, and this use user hook is we are importing from the clerk neckjs and is
+59:0559 minutes, 5 secondssign in will tell you whether user is already signed in or not. If user is already sign in then you can uh simply
+59:1459 minutes, 14 secondshide this button or you can wrap it something like this.
+59:2159 minutes, 21 secondsLet's see it's not affecting anything.
+59:2459 minutes, 24 secondsAs we are using a use user obviously we need to make sure this particular component is on the client side. Okay.
+59:3259 minutes, 32 secondsAnd now you can simply add a condition is sign in otherwise
+59:4259 minutes, 42 secondsI here we'll say if not sign in then show this sign in button otherwise um
+59:5059 minutes, 50 secondssimply add over here we can add condition and then we'll add a button to say dashboard and
+1:00:001 hourmake sure to close the curly braces and then save it. Okay. Now, if I go back, you will see now it's showing a dashboard. Perfect. Also, um I will copy
+1:00:091 hour, 9 secondsthis gradient color and styling as it is and I will paste it to this button which
+1:00:171 hour, 17 secondswe just added and then save it. So, we have the dashboard. Perfect. Then you can simply
+1:00:241 hour, 24 secondswrap this inside the link tag with a h reference and then you can navigate to a dashboard route.
+1:00:331 hour, 33 secondsSo we'll navigate to a dashboard route something like this and then save it.
+1:00:371 hour, 37 secondsAnd now if I click on dashboard it navigates to the dashboard. And here everything will be as it is. And that's
+1:00:441 hour, 44 secondsconclude our uh phase two which is nothing but implementing a landing screen. So you can also go back to a
+1:00:521 hour, 52 secondstracer and go to that ticket. Oh, let me stop this. Open a board and inside this phase two.
+1:01:011 hour, 1 minute, 1 secondUh if you carefully check all the acceptance criteria, you will see that the landing screen is implemented. We
+1:01:081 hour, 1 minute, 8 secondshave all the six section. Then we have the sign in and sign in button. That's good. On click of sign in, it's navigate to sign in. But if it's already um sign
+1:01:171 hour, 1 minute, 17 secondsin then we we are replacing that with the dashboard uh button then page is responsive. So basically in order to verify whether the
+1:01:261 hour, 1 minute, 26 secondspage is responsive or not simply go to the inspect panel and here you will see this button toggle device just click on
+1:01:331 hour, 1 minute, 33 secondsit and if you see on mobile view this is how it look like. Um you can switch to this response as well to verify on
+1:01:401 hour, 1 minute, 40 secondsdifferent different screen size. See perfect. It means it's completely responsive and no layout shift on a hydration error. That's perfect. So all
+1:01:491 hour, 1 minute, 49 secondsthe acceptance criteria mentioned inside this ticket is agreed. It means the phase two is now complete. Whenever you
+1:01:571 hour, 1 minute, 57 secondsfinished any phase you have option just click on this icon and then say done here as well. This is completed. Now
+1:02:051 hour, 2 minutes, 5 secondsnext thing we need to implement is a social account connections. Okay, that is very interesting part because that's
+1:02:121 hour, 2 minutes, 12 secondsdrive you our complete application features. Okay, so let's jump on the phase three.

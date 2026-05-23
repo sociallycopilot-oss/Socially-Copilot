@@ -1,0 +1,40 @@
+---
+description: Code quality standards — clean, type-safe, no dead code
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Code Quality Standards
+
+## TypeScript
+
+- No `any` types. Use proper types or `unknown` with type guards.
+- Export types for all database models from `src/db/schema.ts`.
+- Use `import type` for type-only imports.
+
+## React / Next.js
+
+- No inline styles. Use Tailwind classes.
+- No `console.log` left in committed code. Use it for debugging, remove before reporting.
+- Add `suppressHydrationWarning` to `<html>` tag (required for next-themes).
+- Handle loading and error states in pages that fetch data.
+
+## Naming
+
+- Files: kebab-case (`dashboard-nav.ts`, `image-editor.tsx`)
+- Components: PascalCase (`DashboardHeader`, `StatCard`)
+- Functions/variables: camelCase (`getUserPlan`, `postId`)
+- Database tables: snake_case (`social_accounts`, `post_targets`)
+- Env vars: SCREAMING_SNAKE_CASE (`GEMINI_API_KEY`)
+
+## Imports
+
+- Use the `@/` alias for all project imports: `import { Button } from "@/components/ui/button"`
+- Never use relative paths that go up more than one level (`../../` is a smell).
+- Group imports: external packages first, then `@/` project imports, then relative imports.
+
+## No dead code
+
+- Do not leave commented-out code blocks.
+- Do not create files "for later" that aren't used by the current chapter.
+- Remove unused imports before reporting.

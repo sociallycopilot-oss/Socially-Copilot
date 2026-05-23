@@ -1,0 +1,19 @@
+{
+  "name": "social-ai-bot-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix social-copilot",
+    "build": "npm run build --prefix social-copilot",
+    "start": "npm run start --prefix social-copilot",
+    "lint": "npm run lint --prefix social-copilot",
+    "typecheck": "npm run typecheck --prefix social-copilot",
+    "check": "npm run check --prefix social-copilot"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^7.4.1",
+    "@google/generative-ai": "^0.24.1",
+    "framer-motion": "^12.40.0",
+    "imagekitio-next": "^1.0.1",
+    "inngest": "^4.4.0"
+  }
+}

@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Next.js
+social-copilot/.next/
+social-copilot/out/
+
+# Build / debug
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vercel
+social-copilot/.clerk/

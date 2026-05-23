@@ -1,0 +1,24 @@
+Chapter 15: Setting Page
+2:25:512 hours, 25 minutes, 51 secondsNow we are going to add some of the uh settings under the setting options. So for that one we'll go back to anti-gravity obviously which is not
+2:25:592 hours, 25 minutes, 59 secondsinside our ticket but you can add your own ticket and then uh tracer will create ticket in order to track it but
+2:26:072 hours, 26 minutes, 7 secondsuh in this case we'll just go ahead and we'll just going to implement it. So let me close all of this tab. Inside the
+2:26:152 hours, 26 minutes, 15 secondsAI agent we are going to add add settings page. In that add some settings
+2:26:262 hours, 26 minutes, 26 secondsoption for user which is um which is important
+2:26:332 hours, 26 minutes, 33 secondsinside this app. Give me list of features which you think is important.
+2:26:442 hours, 26 minutes, 44 secondsAlso I want to add notification
+2:26:482 hours, 26 minutes, 48 secondsfeature in or not feature uh using plunk email notification.
+2:27:002 hours, 27 minutesSo I add that two and suggest me some more in
+2:27:092 hours, 27 minutes, 9 secondsokay so that's all we can write okay and then send it so obviously if you don't have any idea and you are out of um idea
+2:27:172 hours, 27 minutes, 17 secondsuh for a particular feature then you can always ask to the AI model and here we go our setting page is also ready so
+2:27:252 hours, 27 minutes, 25 secondswhatever we added everything is implemented and inside that it uses a clerk profile component for the profile
+2:27:322 hours, 27 minutes, 32 secondssection. For the notification, you have option to enable uh certain notification as well. Then under the prefer section,
+2:27:402 hours, 27 minutes, 40 secondsyou will see um it's a AI tone how you want you can set that AI tone as well and the time zone and once it done you
+2:27:472 hours, 27 minutes, 47 secondscan simply save these changes. Okay, so that's how our setting section is now completed. For the email notification,
+2:27:552 hours, 27 minutes, 55 secondsI'm using a plunk email. So you can simply go to the plunk um dashboard. I already log in. I'm not sure but you can
+2:28:032 hours, 28 minutes, 3 secondsgo to this app.plunk.com and simply sign in. From there you will get an secret key. Make sure to use that
+2:28:112 hours, 28 minutes, 11 secondssecret key. So inside env you have to add this plunk API key.
+2:28:182 hours, 28 minutes, 18 secondsSo if I go to this dashboard.
+2:28:232 hours, 28 minutes, 23 secondsSo let's go to this new platform. from the recently move to the new platform.
+2:28:272 hours, 28 minutes, 27 secondsSo from there copy this secret key and then paste it here and save it. Once you save then you can send the notification
+2:28:362 hours, 28 minutes, 36 secondsas well. You can simply tell to the um AI agent to implement the notification section. Currently just a placeholder
+2:28:442 hours, 28 minutes, 44 secondsbut you can add that uh with a working logic.

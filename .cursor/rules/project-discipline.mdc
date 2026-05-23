@@ -1,0 +1,48 @@
+---
+description: Core project discipline — one chapter at a time, no scope creep, no duplicates
+alwaysApply: true
+---
+
+# Social Copilot — Project Discipline
+
+## Build process
+
+This project is built **one chapter at a time** following `docs/BUILD-PLAN.md`. Each chapter has its own doc in `docs/chapter-XX-name.md`.
+
+**Rules:**
+1. Only implement the chapter you are explicitly asked to implement. Never work ahead.
+2. Do not create functionality from a later chapter. If a feature isn't in the current chapter's scope, leave it as a placeholder.
+3. After implementing a chapter, run `npm run lint` and `npm run build`. Report any errors.
+4. After schema changes, remind the user to run `npm run db:push`.
+
+## No scope creep
+
+- Do NOT add features, pages, or integrations not specified in the current chapter doc.
+- Do NOT refactor code from previous chapters unless the current chapter explicitly requires it.
+- Do NOT install packages not listed in the current chapter's dependencies section.
+- Do NOT create "bonus" files, utils, or helpers beyond what the chapter specifies.
+
+## No duplicates
+
+- Before creating any file, check if it already exists. Reuse and modify existing files.
+- Before creating a component, check `src/components/` for an existing one that does the same thing.
+- Before adding a utility function, check `src/lib/` for existing helpers.
+- Never create a second version of a file (e.g., `DashboardHeader2.tsx`).
+
+## File structure
+
+All source code lives in `social-copilot/src/`. Follow the existing structure:
+- Routes: `src/app/`
+- Dashboard components: `src/components/dashboard/`
+- UI primitives: `src/components/ui/` (shadcn — do not edit these)
+- Database: `src/db/schema.ts` and `src/db/index.ts`
+- Helpers: `src/lib/`
+- Hooks: `src/hooks/`
+
+## Reporting
+
+After completing a chapter, provide:
+1. List of files created or modified
+2. `npm run lint` result
+3. `npm run build` result
+4. Any issues or questions for the user

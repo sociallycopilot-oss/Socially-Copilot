@@ -1,0 +1,90 @@
+Chapter 8: Schedule Post
+1:37:031 hour, 37 minutes, 3 secondsNow we already have the ingest integrated. But let me tell you what is inest is. Ingest is nothing but an um
+1:37:101 hour, 37 minutes, 10 secondsbackground execution platform where you can run the longunning APIs um run a
+1:37:171 hour, 37 minutes, 17 secondschrome job background job and very easy to integrate. The most important thing it's free to use. So you don't need to pay anything for it. Also if you have
+1:37:261 hour, 37 minutes, 26 secondsany complicated uh execution workflow you can easily define inside the ingest.
+1:37:321 hour, 37 minutes, 32 secondsIn many of my video I use this inest in lot of different projects as well. Okay.
+1:37:391 hour, 37 minutes, 39 secondsAnd that's what we are going to u run it for our app. So first thing I will go to the documentation. I will put the link in the description for this inest.
+1:37:501 hour, 37 minutes, 50 secondsAnd then uh obviously it's already installed and set up but you just need to run. So copy this command, go back to
+1:37:571 hour, 37 minutes, 57 secondsyour project and then inside your terminal you can simply
+1:38:041 hour, 38 minutes, 4 secondspaste it. So it will open in the port localhost.
+1:38:091 hour, 38 minutes, 9 secondsUh it will open in localhost 8288. So if I open it, this is how your ingest uh
+1:38:161 hour, 38 minutes, 16 secondsdev server is now running. But once you deploy your application to production, you have to make sure you will connect your app with the ingest cloud. Okay. So
+1:38:251 hour, 38 minutes, 25 secondson their platform you just need to sign in and make sure to connect which I'm going to tell you at the end of this course. So don't worry because we have a dedicated chapter to deploy our app.
+1:38:361 hour, 38 minutes, 36 secondsNow inside this app if you see it's saying not sync right and this is the API/est endpoint on to which it's trying to
+1:38:451 hour, 38 minutes, 45 secondsconnect. So if I go to this app under this API you will see a route called ingest. It's already there but still not
+1:38:531 hour, 38 minutes, 53 secondsconnecting. That's because if I go to this dev uh console over here, you'll find an error and it's saying in local
+1:39:021 hour, 39 minutes, 2 secondsyou have to set this ingest dev is equal to one inside your dot environment variable. So
+1:39:101 hour, 39 minutes, 10 secondsI will just paste this inestdev is equal to one. Okay. But once you deploy your application on server right it will automatically generate the signing key.
+1:39:211 hour, 39 minutes, 21 secondsSo you don't need to do it right now.
+1:39:231 hour, 39 minutes, 23 secondsAnd if you see now it's sync. Now if I go to the function if you see we have one function called publish post. Okay.
+1:39:301 hour, 39 minutes, 30 secondsBasically um in this in this function it uh publish your post on the social media
+1:39:371 hour, 39 minutes, 37 secondsplatform. And in order to check that you can simply go to app. I don't know whether it's an app or maybe inside the
+1:39:461 hour, 39 minutes, 46 secondslibrary. If I go to this ingest, you will see a function.ts and that's where we have this publish post event. Okay.
+1:39:541 hour, 39 minutes, 54 secondsSo inside that I think a lot of things already mentioned and inside this if you
+1:40:011 hour, 40 minutes, 1 secondum check this command the it is just an publishing logic obviously we are going to implement here but for now it just
+1:40:081 hour, 40 minutes, 8 secondslogin it. All right. So it means we have to tell an AI agent to implement that logic. If it's missing, make sure to
+1:40:151 hour, 40 minutes, 15 secondsupdate that. Okay. So based on your uh social media platform, the logic might get changed. So I'm going to open an AI
+1:40:241 hour, 40 minutes, 24 secondsagent and we're going to add it inside post
+1:40:311 hour, 40 minutes, 31 secondsor here we'll say schedule post ingest
+1:40:391 hour, 40 minutes, 39 secondsfunction um add post API
+1:40:471 hour, 40 minutes, 47 secondsuh call or post API implementation to post user
+1:40:561 hour, 40 minutes, 56 secondsor to post users. Uh we don't know but user post on
+1:41:041 hour, 41 minutes, 4 secondsproper platform. Okay.
+1:41:111 hour, 41 minutes, 11 secondsBased on selected platform for that post.
+1:41:191 hour, 41 minutes, 19 secondsSo that's what we mention.
+1:41:241 hour, 41 minutes, 24 secondsPerfect. And then we're going to just send it. Sometimes you have to just go to the developers documentation and from
+1:41:331 hour, 41 minutes, 33 secondsthere copy the document URL and pass to the AI agent. So agent will understand um the with the latest documentation how
+1:41:411 hour, 41 minutes, 41 secondsto post video and all. Okay. We also have API reference. Uh so for example if you want to post it just click on it and
+1:41:501 hour, 41 minutes, 50 secondshere this is retrive but if in order to add it you can just search.
+1:41:561 hour, 41 minutes, 56 secondsSo over here under the manage post we have option called create post it means you have to
+1:42:041 hour, 42 minutes, 4 secondspost it on the Twitter in in this case right and you can just simply pass it. So if I change this to a JavaScript.
+1:42:121 hour, 42 minutes, 12 secondsSo this is the API endpoint.
+1:42:151 hour, 42 minutes, 15 secondsSo let's copy that and pass
+1:42:221 hour, 42 minutes, 22 secondsto this one. Okay. If it did not implement correctly and if you see it's implemented currently as per the documentation the
+1:42:311 hour, 42 minutes, 31 secondsplatform is changed to X and not the Twitter anymore. So the this is the correct URL for it and it basically uses
+1:42:391 hour, 42 minutes, 39 secondsthe old one. So change this Twitter to X and I think other than that it look good
+1:42:461 hour, 42 minutes, 46 secondsto me. So let's save it and you can always compare with the whatever the data you saw inside this documentation.
+1:42:551 hour, 42 minutes, 55 secondsOkay.
+1:42:571 hour, 42 minutes, 57 secondsNow once you save it, let's accept all these changes. You can go back inside your application
+1:43:041 hour, 43 minutes, 4 secondsand then you can fill up that. Now obviously if you want you can schedule it otherwise you can even post it
+1:43:101 hour, 43 minutes, 10 secondsimmediately. Once you click post it should trigger this event. If it's
+1:43:181 hour, 43 minutes, 18 secondsnot triggering then we have to fix something else.
+1:43:251 hour, 43 minutes, 25 secondsSo let me go back.
+1:43:291 hour, 43 minutes, 29 secondsSomehow it did not trigger this inject function. So it means when user click on post now it should trigger this
+1:43:371 hour, 43 minutes, 37 secondsfunction. So we have to add that. So here we can say so let me show you where. So on this post now button on
+1:43:451 hour, 43 minutes, 45 secondspost now. If user did not schedule it then make sure
+1:43:541 hour, 43 minutes, 54 secondsto post on social platform now. Okay. And no need to run any
+1:44:041 hour, 44 minutes, 4 secondsbackground job for schedule.
+1:44:121 hour, 44 minutes, 12 secondsjust simply post using ingest function and then hit
+1:44:201 hour, 44 minutes, 20 secondsenter. So basically idea is uh whenever user click on post now and did not
+1:44:281 hour, 44 minutes, 28 secondsenable the schedule post then we have to schedule immediately otherwise user will select that and then you can add or
+1:44:361 hour, 44 minutes, 36 secondschange this button to schedule post already change to schedule post then it will uh schedule post and then our inest
+1:44:431 hour, 44 minutes, 43 secondsfunction will automatically uh schedule at the specific time. So now it is implemented. So let's test this out. But
+1:44:511 hour, 44 minutes, 51 secondsbefore that inside the function.ts which is inside the inest folder make sure for
+1:44:581 hour, 44 minutes, 58 secondsthe Twitter right because for each of platform uh the publishing the post is different right. So over here if you see
+1:45:071 hour, 45 minutes, 7 secondswe have the Twitter platform and it's making that API call and I think everything look good. Um I just verified
+1:45:141 hour, 45 minutes, 14 secondsthat this API. twitter.com also work or you can even change this to X as well.
+1:45:201 hour, 45 minutes, 20 secondsIt's totally up to you. Now if I go back and let's write some post. So here we'll
+1:45:261 hour, 45 minutes, 26 secondssay download Tasky Beer app. So we are creating this post for the Twitter. So I will generate it. On the right hand side
+1:45:341 hour, 45 minutes, 34 secondsyou will see the actual preview how it looks on the uh Twitter. Uh I just updated little bit of UI. I will just
+1:45:441 hour, 45 minutes, 44 secondskeep this media for now and I want to test it. So I will just post it now immediately. So we'll say post now on
+1:45:511 hour, 45 minutes, 51 secondsthis side uh inside the ingest you will see the post publish is completed. So first it will fetch the post then get
+1:45:581 hour, 45 minutes, 58 secondsthe target on which platform he need to post and then um it look like it's published successfully. If I go to my
+1:46:051 hour, 46 minutes, 5 secondsTwitter account, so I will open my Twitter account. Um, and boom. If you see just 21 second ago,
+1:46:141 hour, 46 minutes, 14 secondsmean just now whatever the post we added, it posted on the platform. Pretty cool, right? Obviously, I I don't want
+1:46:211 hour, 46 minutes, 21 secondsthis. So, I will delete it from the platform. But it means our posting on YouTube, sorry, on Twitter is now
+1:46:291 hour, 46 minutes, 29 secondsworking. Okay. Now, same thing you can do uh by just scheduling it. So if I add
+1:46:361 hour, 46 minutes, 36 secondssomething task beer app um I will generate this the post I will select the platform then
+1:46:441 hour, 46 minutes, 44 secondsyou can even upload the image so I have image so which I'm going to upload it
+1:46:521 hour, 46 minutes, 52 secondsand on the right hand side you will see this preview okay once that is done you can even schedule it on a specific time
+1:47:001 hour, 47 minutesnow here I'm going to change this time okay so I'm just going to update it every 15 minutes. User can post it not
+1:47:071 hour, 47 minutes, 7 secondsevery seconds. Okay? But for now, let's say you want to post it at 3:10 p.m. And then you can simply say schedule post.
+1:47:161 hour, 47 minutes, 16 secondsAnd once you save the schedule post inside your database, if I go back to our database over here,
+1:47:251 hour, 47 minutes, 25 secondsyou will see your post. Okay, it's saying fail. Um, okay. So that's where
+1:47:331 hour, 47 minutes, 33 secondslet me go back and check it. So right now if it if if you see it is in Q. So this is different one. So this is the
+1:47:411 hour, 47 minutes, 41 secondsfirst one which we just added and it's saying it is in schedule. It will
+1:47:471 hour, 47 minutes, 47 secondspublish at 3:10. So I think that's the one we created. Perfect. Okay. So this is the fail one is a different one I
+1:47:561 hour, 47 minutes, 56 secondsthink. So but this is the one which we just created because we schedule it right and that's why it's showing schedule
+1:48:041 hour, 48 minutes, 4 secondsand inside this if you see as soon as you schedule the ingest will put it in the queue and at the specific time it
+1:48:121 hour, 48 minutes, 12 secondswill publish your post. That's how straightforward it is. So that's all. If you have any question any doubt um let me know in the comment section.

@@ -1,0 +1,30 @@
+Chapter 9: Calendar & Post List
+1:48:241 hour, 48 minutes, 24 secondsNow the next ticket and next phase is a content calendar. So this content calendar will basically show you when
+1:48:331 hour, 48 minutes, 33 secondsyou are scheduled your post and that post will show you in that particular day inside the calendar. So so it will
+1:48:401 hour, 48 minutes, 40 secondsbuild the visual content calendar at this particular page and showing all the schedule and published post on monthly, weekly and daily view. So basically it will create a new calendar page as well.
+1:48:521 hour, 48 minutes, 52 secondsThen we have the post detail drawer. Uh on click or click of your post, it will show you the post detail. Uh you can
+1:49:001 hour, 49 minuteseven reschedule it by using just drag and drop option. And these are some acceptance criteria which you need to test it later on. You can add more
+1:49:091 hour, 49 minutes, 9 secondsdetail but first let's implement the basic structure and then you can keep improving it. Um so let's do it. Now one
+1:49:171 hour, 49 minutes, 17 secondsmore important thing I want to tell you about this dresser that you can assign this ticket to your teammates. Okay. So basically uh in my in my case I I'm the
+1:49:261 hour, 49 minutes, 26 secondsonly one but you if you have a couple of people working on your project you can simply assign the task and then that task will implement by that particular
+1:49:341 hour, 49 minutes, 34 secondsuser. So obviously he can use any AI agent as well. So right now I will just copy this u requirements. I will open
+1:49:441 hour, 49 minutes, 44 secondsthe AI agent inside the new tab and simply we'll paste it here and then let's wait for the implementation now.
+1:49:531 hour, 49 minutes, 53 secondsAnd if you see now it is implemented.
+1:49:571 hour, 49 minutes, 57 secondsSo under this calendar we have this page and inside the page we will find the post calendar section. So let's go ahead
+1:50:041 hour, 50 minutes, 4 secondsand check it out. So I will go to this calendar and over here you will see the current month calendar and as you know
+1:50:121 hour, 50 minutes, 12 secondsthat we already posted a two post and that's why it's showing for today's for that particular uh platform. So we
+1:50:201 hour, 50 minutes, 20 secondsposted for the Twitter and it's showing in that color. If I open it will open a drawer and it it show the content.
+1:50:281 hour, 50 minutes, 28 secondsObviously you can change this UI if you really don't like it. uh you again have option to uh publish now or you can even
+1:50:361 hour, 50 minutes, 36 secondsedit it. I don't think so edit is working properly but you can fix it.
+1:50:401 hour, 50 minutes, 40 secondsAnother important thing that you can easily move between the dates you have the different different view. So you can
+1:50:471 hour, 50 minutes, 47 secondschange this to a weekly view and if you see for the week between 22 and 28 for that day you will find the your post.
+1:50:581 hour, 50 minutes, 58 secondsOkay. And we also have the day view as well. So for a day view you will find in between that particular time slot we
+1:51:071 hour, 51 minutes, 7 secondsupdated this uh or added this post. Now another interesting thing that you can easily drag it and drop it to any other
+1:51:151 hour, 51 minutes, 15 secondsdate if you want to reschedule. Now this particular post is already scheduled. So obviously you cannot move that okay because it will come back. It's already
+1:51:231 hour, 51 minutes, 23 secondspublished. But in future if you want to reschedu reschedule it you can simply drag and drop it. So that's how your
+1:51:311 hour, 51 minutes, 31 secondscontent calendar is ready. Now inside this content calendar I'm going to add one more feature. So you can be a move
+1:51:381 hour, 51 minutes, 38 secondsbetween the uh post and the calendar but or maybe we can add a new option called
+1:51:461 hour, 51 minutes, 46 secondspost and inside that you can show all the schedule and publish post as well.
+1:51:521 hour, 51 minutes, 52 secondsOkay, instead of adding everything inside this calendar, it's totally up to you how you want to handle um your UI
+1:51:591 hour, 51 minutes, 59 secondsdesign because the u in a logical perspective uh the implementation for the calendar it's already completed but
+1:52:071 hour, 52 minutes, 7 secondsif you any question and if you want to update anything you can simply update it. Now I will pause the video and I will going to update this calendar view little bit.

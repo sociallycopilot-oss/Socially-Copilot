@@ -1,0 +1,89 @@
+Chapter 2: Project Setup
+15:3615 minutes, 36 secondsNow let's create a NexJS application and then we are going to set up a shad CN UI component library. So simply navigate to the NexJS.org.
+15:4715 minutes, 47 secondsNjs is a React framework to develop the web applications. And as you know that in many of my previous video we use the Njs to develop the web application.
+15:5915 minutes, 59 secondsSo simply copy this command which is npx create next app at latest. Once you copy
+16:0716 minutes, 7 secondsit, go back to your uh project or folder where you want to create this project and then simply open a folder at that
+16:1616 minutes, 16 secondsterminal. So let me go back and then here I will open a terminal. If
+16:2616 minutes, 26 secondsyou're using Windows then make sure to open a command prompt. After that let me
+16:3316 minutes, 33 secondsincrease this size and then simply paste the uh command which you copied. After
+16:4116 minutes, 41 secondsentering it will ask you do you want to proceed. Now if you see over here it installing the NJ 16.2.1
+16:4916 minutes, 49 secondsversion because we mention it that we want a latest version of NJS. But if you want to use any specific version, make
+16:5816 minutes, 58 secondssure to give any that specific version number. Over here, we'll say yes to proceed. Then give the project name. I
+17:0617 minutes, 6 secondswill give it as a social copilot and then hit enter. Then it you you'll get
+17:1417 minutes, 14 secondsthree option which is uh use a recommended default setting or use a previous setting or customize setting.
+17:2017 minutes, 20 secondsNow I will select the recommended setting which include a typescript a tailwind CSS app router. Okay. So we'll go with that. And if you see it start
+17:2917 minutes, 29 secondsinstalling some dependency and some dev dependency as well. And if you see our project is now ready. Now simply open Google's anti-gravity.
+17:4117 minutes, 41 secondsIf you don't have the Google anti-gravity, simply search on Google called Google anti-gravity and then you
+17:4817 minutes, 48 secondscan use this or install this Google anti-gravity.
+17:5217 minutes, 52 secondsBut in this project, you can use any ID like VS code, Google anti-gravity, codeex or even clot. It's totally up to
+18:0018 minutesyou. I'm using Google anti-gravity because it has the Gemini and it's free to use. Okay? So you can simply use it
+18:0818 minutes, 8 secondscompletely for free. Once you have the Google anti-gravity open then click on open folder where you just created your
+18:1618 minutes, 16 secondsproject. uh in my case I'm going to open inside this project folder
+18:2518 minutes, 25 secondsNexJS react and if you see this social copilot simply open that project inside your Google anti-gravity here say yes I
+18:3418 minutes, 34 secondstrust the author and then on the left hand side you will see some of the folders and file now let me walk through
+18:4118 minutes, 41 secondsquickly what this each folder contains now very first folder which is app folder will contain all your pages, all
+18:4918 minutes, 49 secondsthe components, routes, everything is inside this app folder. Inside that we have the global CSS file which is a
+18:5618 minutes, 56 secondsglobally applied um CSS. So whenever you want to apply anything globally throughout the application, you can
+19:0319 minutes, 3 secondssimply mention inside this global CSS file. Then we have layout.tsx file which contain your root layout of your
+19:1119 minutes, 11 secondsapplication. Inside this if you see um at the top we have some custom font applied then we also have metadata which is very important for the SEO purpose.
+19:2319 minutes, 23 secondsNow based on our application you we we are going to update this metadata as well. Then inside this root layout you
+19:3119 minutes, 31 secondswill see this HTML and body tag and into this body tag you will see the children are getting rendered. Right now these
+19:3919 minutes, 39 secondschildren nothing but the different pages. Then we have the page.tsx which is the default page of our application.
+19:4619 minutes, 46 secondsNow once we run the application you will see this this particular page a line of code is getting render inside the browser.
+19:5319 minutes, 53 secondsAfter this we have the node module folder which is uh which we are going not going to touch any time because which contain whatever the packages we
+20:0220 minutes, 2 secondsinstall right that supporting packages will be inside the node module folder.
+20:0720 minutes, 7 secondsThen we have the public folder which contain all your files not files but images assets which you want to use from
+20:1520 minutes, 15 secondsyour local uh application which you can keep it inside the public folder and it will be easy uh to access it which I'm
+20:2220 minutes, 22 secondsgoing to uh tell you how it actually works. Then uh recently they added this agents.md
+20:2920 minutes, 29 secondsand cloud.md. Now this agents and cloud is very important if you are using an AI agent to build your application. So
+20:3820 minutes, 38 secondswhatever the instruction you want to add you can add inside your agents.m MD file. Okay. Then we have the next
+20:4520 minutes, 45 secondsdoconfig.ts file which contain a configuration related to your NexJS application. Then we have package.json
+20:5220 minutes, 52 secondswhich contain the name and version of your application along with the script to run and to build your application.
+21:0021 minutesthe dependency along with their version and some dev dependency.
+21:0621 minutes, 6 secondsWhenever you make any changes inside the dev dependency version or you can or if you remove or add any uh dependency make
+21:1421 minutes, 14 secondssure to install u using an npm install command. Okay, inside the terminal you have to execute it so that it will
+21:2221 minutes, 22 secondsupdate your application packages. And then we have port CSS and tsconfig uh file as well. Now let's run our
+21:3121 minutes, 31 secondsapplication. So simply go to the terminal, click new terminal and it will open terminal inside your uh Google
+21:3821 minutes, 38 secondsanti-gravity. Now you can simply drag it up. Now there is a 95% is same what you
+21:4521 minutes, 45 secondssaw inside the VS code. Only change is u inside the Google anti-gravity we have this agent added. Okay. So it's totally up to you which one you want to use.
+21:5721 minutes, 57 secondsNow next thing let's run it. So over here I will run using npm run dev
+22:0422 minutes, 4 secondscommand and then simply if you see your application is running on port local
+22:1222 minutes, 12 seconds3001. So maybe I'm running another application on local 3000 port. But if I
+22:1822 minutes, 18 secondsopen this local host 3001, you will see our default page is now rendering. Okay, next thing
+22:2722 minutes, 27 secondsif I made any update inside the page.tsx for example, let me remove all of this code
+22:3522 minutes, 35 secondsand then we going to replace that simply with say let's say hello tube guru g. So guys, if you did not subscribe to our channel, make sure to subscribe, okay?
+22:4622 minutes, 46 secondsAnd if you see as soon as I save it, it automatically reload your browser and show all the new changes. Okay. So
+22:5422 minutes, 54 secondsthat's how you have to create your NexJS application and run it very first time.
+22:5922 minutes, 59 secondsNow next important thing that we need to do is to set up the shaden. Okay, because we already created the NexJS
+23:0823 minutes, 8 secondsapplication. So simply go to the UI.shhaten.com shadsen.com and inside that simply go to the docs.
+23:1723 minutes, 17 secondsNow shadsen is very popular uh UI component library among the developers is based on tailwind CSS and it's free
+23:2423 minutes, 24 secondsto use. Inside the installation you can select the framework. So I will select the NexJS and then here you have the
+23:3223 minutes, 32 secondscommand. Okay. So you can simply copy this command and then inside the new tab you can
+23:3923 minutes, 39 secondssimply execute it. Now within recent NexJS uh sorry recent shad CN command um
+23:4723 minutes, 47 secondsyou will find some few changes inside the chat. Now it will give you two different option uh to install the
+23:5523 minutes, 55 secondsshadian. So first we'll wait and if you see it give the radics and base I will go with the base and I will go with the
+24:0324 minutes, 3 secondsfirst noa option for the theme and icons and if you see it installing the dependency after this you have to copy
+24:1224 minutes, 12 secondsthis command. Now there are a couple of way that you can uh use this shaden component. Either you can install all
+24:2024 minutes, 20 secondsthe component at once by copying this line of code or whichever component you need. You can simply copy or um install
+24:2924 minutes, 29 secondsonly that component. Okay, it's totally up to you. Now in my case, I'm going to install add all the components. So I
+24:3624 minutes, 36 secondswill copy paste this command. Hit enter and then press A to select all the components at once and then hit enter.
+24:4624 minutes, 46 secondsbecause we are using an AI agent. So obviously it will be helpful for a agent uh to use the pre-existing components
+24:5324 minutes, 53 secondsand it help us to save your AI model tokens as well if you're using any paid model. Okay. So making this basic uh
+25:0325 minutes, 3 secondssetup uh will be very helpful for your AI. Now if you see uh your component
+25:1125 minutes, 11 secondsum is ready. Okay. So inside the component folder under the UI folder you will see all the shadian component and
+25:1825 minutes, 18 secondsin order to use it you can simply use it something like this. Let's say if you want to use button right. So I will import it from this button UI component
+25:2725 minutes, 27 secondsand here we will say subscribe and then save it. Once you save I will go back to our application and then you
+25:3525 minutes, 35 secondswill see that subscribe button is showing on the screen. Pretty cool right now. Another thing if you see currently
+25:4225 minutes, 42 secondswe have this default font added but if you want to update your application font means throughout the application simply
+25:5025 minutes, 50 secondsgo to the layout.tsx tsx I will remove this uh default font and here if you see this font is importing from the Google
+25:5925 minutes, 59 secondsfont so you can simply go to the Google font and whichever font you like it you can
+26:0726 minutes, 7 secondsselect that font I mostly use this outfit font which is my one of my favorite font in many of my application
+26:1326 minutes, 13 secondsI always use this outfit font so I'm going to use that so if you even though if you search that font it automatically
+26:2126 minutes, 21 secondsly give you the suggestion. Okay. And once you have that, you have to initialize that font first. So we'll say
+26:2726 minutes, 27 secondsoutfit is equal to just outfit
+26:3426 minutes, 34 secondsand then we'll say subset and Latin
+26:4326 minutes, 43 secondsand then inside this HTML class name, let me remove the existing one.
+26:4926 minutes, 49 secondsSo here we'll say outfit dot class name and then save it and once you save go back you will see now your font is
+26:5726 minutes, 57 secondschanged. Okay perfect. So that's how easily uh you can update your complete application font as well. And anytime
+27:0527 minutes, 5 secondsyou can update it just you need to import that particular font from the Google font and then you can use it. But if you want have customized font, you
+27:1427 minutes, 14 secondscan add it inside your public folder and refer that font inside your layout.tsx file.

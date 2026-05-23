@@ -1,0 +1,13 @@
+hapter 10: Update and Enhance Design
+1:52:201 hour, 52 minutes, 20 secondsNow here I completely replace the calendar UI with a new one. I just
+1:52:281 hour, 52 minutes, 28 secondssimply copy the existing code and then you can paste it inside the cloud and cl and tell cloud that you want and high
+1:52:351 hour, 52 minutes, 35 secondsquality design. Okay, without changing the logic and he will give you the only code which you pasteed. Obviously it will update uh with the proper UIUX
+1:52:441 hour, 52 minutes, 44 secondsdesign and here is the result. Obviously we have the week day. So functionality wise everything is same also you will
+1:52:521 hour, 52 minutes, 52 secondsfind that for different platform the color code is different. I also added this tab view. Okay. So you uh if I
+1:52:591 hour, 52 minutes, 59 secondsclick on this post view you will see that we have the come all the post which one is draft which one is in schedule
+1:53:061 hour, 53 minutes, 6 secondswhich one is published everything you'll find under this uh post view tab section. Okay which is come under
+1:53:141 hour, 53 minutes, 14 secondscalendar section only. Then inside the add new post I just little bit update the design functionality wise everything
+1:53:221 hour, 53 minutes, 22 secondsexact same just um the design wise it's little bit now updated okay so you can also give us a try you can simply copy
+1:53:311 hour, 53 minutes, 31 secondsthe code put it in the cloud and then cloud will take care of your UIUX design.
+1:53:411 hour, 53 minutes, 41 secondsNow inside the create post when user upload any media and user want to add any AI transformation like removing
+1:53:481 hour, 53 minutes, 48 secondsbackground extending uh the existing uploaded image or any effects to the image he can directly do
